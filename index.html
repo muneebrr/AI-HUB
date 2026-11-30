@@ -1,0 +1,228 @@
+
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI HUB - Discover AI Tools</title>
+    <meta name="description" content="Discover the best AI tools for chat, images, video, coding and productivity.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                AI <span>HUB</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#explore">Explore</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <a href="mailto:hello@yourdomain.com" class="submit-btn">
+                + Submit Tool
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero container">
+
+        <div class="hero-badge">
+            <span class="live-dot"></span>
+            YOUR DIRECTORY TO ARTIFICIAL INTELLIGENCE
+        </div>
+
+        <h1>
+            Discover the best
+            <span>AI Tools</span>
+            for everything.
+        </h1>
+
+        <p class="hero-description">
+            Explore powerful AI tools for creativity, productivity,
+            learning, business and everyday work.
+        </p>
+
+        <!-- SEARCH -->
+        <div class="search-box">
+            <span class="search-icon">⌕</span>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search AI tools..."
+            >
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong id="totalTools">50+</strong>
+                <span>AI Tools</span>
+            </div>
+
+            <div>
+                <strong>8</strong>
+                <span>Categories</span>
+            </div>
+
+            <div>
+                <strong>Free & Paid</strong>
+                <span>Pricing Options</span>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container" id="explore">
+
+        <div class="section-heading">
+            <div>
+                <h2>Explore AI Tools</h2>
+                <p>Find the perfect AI tool for your needs.</p>
+            </div>
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+        <div class="categories" id="categories">
+
+            <button class="category-btn active" data-category="All">
+                ✦ All Tools
+            </button>
+
+            <button class="category-btn" data-category="Chat">
+                Chat & Assistants
+            </button>
+
+            <button class="category-btn" data-category="Image">
+                Image
+            </button>
+
+            <button class="category-btn" data-category="Video">
+                Video
+            </button>
+
+            <button class="category-btn" data-category="Writing">
+                Writing
+            </button>
+
+            <button class="category-btn" data-category="Coding">
+                Coding
+            </button>
+
+            <button class="category-btn" data-category="Audio">
+                Audio
+            </button>
+
+            <button class="category-btn" data-category="Productivity">
+                Productivity
+            </button>
+
+            <button class="category-btn" data-category="Research">
+                Research
+            </button>
+
+        </div>
+
+
+        <!-- FILTER BAR -->
+        <div class="filter-bar">
+
+            <p>
+                Showing <strong id="resultCount">50</strong> tools
+            </p>
+
+            <select id="pricingFilter">
+                <option value="All">All Pricing</option>
+                <option value="Free">Free</option>
+                <option value="Freemium">Freemium</option>
+                <option value="Paid">Paid</option>
+            </select>
+
+        </div>
+
+
+        <!-- TOOLS WILL LOAD HERE -->
+        <div class="tools-grid" id="toolsGrid">
+
+        </div>
+
+    </main>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="container about-section" id="about">
+
+        <div>
+            <h2>One place for every AI discovery.</h2>
+
+            <p>
+                AI HUB helps you discover useful artificial intelligence
+                tools in one place. Search, explore categories and visit
+                official AI websites directly.
+            </p>
+        </div>
+
+        <div class="about-badge">
+            ✦ Discover. Explore. Create.
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                AI <span>HUB</span>
+            </a>
+
+            <p>
+                © 2026 AI HUB. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
