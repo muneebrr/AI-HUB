@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://muneebrr.github.io/AI-HUB/sitemap.xml
