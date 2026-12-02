@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
@@ -7,6 +8,42 @@
 
     <url>
         <loc>https://muneebrr.github.io/AI-HUB/tools/chatgpt.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/claude.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/gemini.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/copilot.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/perplexity.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/deepseek.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/canva.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/grammarly.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/leonardo.html</loc>
+    </url>
+
+    <url>
+        <loc>https://muneebrr.github.io/AI-HUB/tools/runway.html</loc>
     </url>
 
 </urlset>

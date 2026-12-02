@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Microsoft Copilot AI - Features, Uses & Pricing | AI HUB</title>
+
+    <meta name="description" content="Explore Microsoft Copilot AI, its features, uses, pricing, advantages and limitations. Learn how Microsoft's AI assistant can improve productivity, writing, research and coding.">
+
+    <meta name="keywords" content="Microsoft Copilot, Copilot AI, Copilot features, Copilot pricing, Microsoft AI assistant">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/copilot.html">
+
+    <meta property="og:title" content="Microsoft Copilot AI - Features, Uses & Pricing">
+    <meta property="og:description" content="Discover Microsoft Copilot AI and explore its features, uses and pricing.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            background: #f5f6fa;
+            color: #252333;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+
+        header {
+            background: #101321;
+            color: white;
+            padding: 11px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        header h2 {
+            color: #65baff;
+            font-size: 21px;
+            letter-spacing: 0.5px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(65,166,255,0.12);
+            color: #9dd4ff;
+            border: 1px solid rgba(65,166,255,0.4);
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #2685e8;
+            color: white;
+        }
+
+        /* HERO */
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 85px;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(0,153,255,0.22), transparent 35%),
+                radial-gradient(circle at 80% 70%, rgba(155,100,255,0.23), transparent 35%),
+                linear-gradient(135deg, #101321, #192b48);
+            color: white;
+        }
+
+        .copilot-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .copilot-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .copilot-brand span {
+            font-size: 15px;
+            font-weight: 600;
+            color: #a9d9ff;
+            letter-spacing: 0.3px;
+        }
+
+        .hero p {
+            max-width: 690px;
+            margin: 0 auto;
+            color: #d0dced;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 10px 22px;
+            background: linear-gradient(135deg, #43b7ff, #786bff);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 6px 18px rgba(65,150,255,0.25);
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 24px rgba(65,150,255,0.35);
+        }
+
+        /* MAIN CONTENT */
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 18px 16px;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            background: white;
+            box-shadow: 0 5px 22px rgba(25,30,60,0.045);
+            border: 1px solid #ededf2;
+        }
+
+        .section h2 {
+            font-size: 18px;
+            margin-bottom: 14px;
+            letter-spacing: -0.4px;
+            color: #252333;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            margin-bottom: 9px;
+        }
+
+        .section p,
+        .section li {
+            font-size: 13px;
+            line-height: 1.65;
+            color: #626174;
+        }
+
+        .section ul,
+        .section ol {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .section a {
+            color: #2685e8;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        /* FAQ ACCORDION */
+
+        .faq {
+            margin: 8px 0;
+            border: 1px solid #e8e8ed;
+            border-radius: 10px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq:hover {
+            border-color: #43aaff;
+        }
+
+        .faq details summary {
+            padding: 11px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #252333;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq details summary::after {
+            content: "+";
+            font-size: 19px;
+            color: #2685e8;
+            transition: 0.3s;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            padding: 0 15px 11px;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.6;
+            color: #666477;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #101321;
+            color: #bfc0d0;
+            text-align: center;
+            padding: 22px 15px;
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 10px 5%;
+            }
+
+            header h2 {
+                font-size: 18px;
+            }
+
+            .back-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 55px 18px 65px;
+            }
+
+            .hero p {
+                font-size: 13px;
+            }
+
+            .copilot-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            .section {
+                padding: 16px 13px;
+            }
+
+            .section h2 {
+                font-size: 17px;
+            }
+
+            .section p,
+            .section li {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <h2>AI HUB</h2>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="copilot-brand">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Microsoft-copilot-2026-seeklogo.svg"
+                 alt="Microsoft Copilot AI Logo">
+            <span>Microsoft Copilot AI</span>
+        </div>
+
+        <p>
+            Discover Microsoft Copilot, an AI assistant designed
+            to help with writing, research, brainstorming,
+            coding and everyday productivity.
+        </p>
+
+        <a href="https://copilot.microsoft.com/" target="_blank"
+           rel="noopener noreferrer" class="btn">
+            Try Microsoft Copilot →
+        </a>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What is Microsoft Copilot AI?</h2>
+
+            <p>
+                Microsoft Copilot is an artificial intelligence
+                assistant developed by Microsoft. It helps users
+                generate content, explore information, understand
+                topics and complete everyday tasks. Copilot can
+                support writing, research, brainstorming and coding
+                through natural language conversations.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Key Features of Microsoft Copilot</h2>
+
+            <ul>
+                <li><strong>AI Writing:</strong> Helps create emails, articles, summaries and professional messages.</li>
+
+                <li><strong>Web Research:</strong> Helps explore topics and find useful information from the web.</li>
+
+                <li><strong>Image Generation:</strong> Can generate images from text prompts through supported features.</li>
+
+                <li><strong>Coding Assistance:</strong> Helps explain code, generate examples and investigate programming errors.</li>
+
+                <li><strong>Productivity Support:</strong> Helps organize ideas, create plans and improve daily workflows.</li>
+
+                <li><strong>Microsoft Integration:</strong> Certain Copilot experiences work with supported Microsoft products and services.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>How Can You Use Microsoft Copilot?</h2>
+
+            <p>Here are some practical ways to use Copilot:</p>
+
+            <ul>
+                <li>Write emails, applications and professional messages.</li>
+                <li>Research topics and understand complex information.</li>
+                <li>Generate creative ideas and content.</li>
+                <li>Get assistance with programming and debugging.</li>
+                <li>Create images using text descriptions.</li>
+                <li>Prepare plans, summaries and study notes.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Microsoft Copilot Pricing</h2>
+
+            <p>
+                Microsoft offers free Copilot access, along with
+                paid plans and additional Copilot features.
+                Pricing, usage limits and available features depend
+                on the specific product, subscription and region.
+            </p>
+
+            <p style="margin-top: 12px;">
+                Explore the latest options on the
+                <a href="https://www.microsoft.com/en-us/microsoft-copilot"
+                   target="_blank" rel="noopener noreferrer">
+                    Official Microsoft Copilot website
+                </a>.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Advantages of Microsoft Copilot</h2>
+
+            <ul>
+                <li>Useful for everyday writing and research.</li>
+                <li>Can help generate creative ideas and images.</li>
+                <li>Supports coding and learning tasks.</li>
+                <li>Offers a free access option.</li>
+                <li>Connects with supported Microsoft services.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Limitations of Microsoft Copilot</h2>
+
+            <ul>
+                <li>AI-generated answers can sometimes be inaccurate.</li>
+                <li>Some advanced features require a subscription.</li>
+                <li>Usage limits may apply to certain features.</li>
+                <li>Features can vary across Copilot products and regions.</li>
+                <li>Important information should always be verified.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Microsoft Copilot vs ChatGPT</h2>
+
+            <p>
+                Microsoft Copilot and ChatGPT are both AI assistants
+                that can help with writing, research, coding and
+                productivity. Copilot has strong connections with
+                Microsoft's ecosystem, while ChatGPT offers its
+                own collection of AI tools and features. The best
+                option depends on your needs and workflow.
+            </p>
+
+            <p style="margin-top: 12px;">
+                Read our
+                <a href="chatgpt.html">ChatGPT AI guide</a>
+                to explore another popular AI assistant.
+            </p>
+        </section>
+
+        <!-- FAQ SECTION -->
+
+        <section class="section">
+            <h2>Frequently Asked Questions About Microsoft Copilot</h2>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Microsoft Copilot free to use?</summary>
+                    <p>
+                        Yes. Microsoft offers a free Copilot option.
+                        Some additional features and experiences
+                        require a paid subscription.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Who developed Microsoft Copilot?</summary>
+                    <p>
+                        Microsoft developed Copilot and integrates
+                        AI technology into its products and services.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Copilot generate images?</summary>
+                    <p>
+                        Yes. Supported Copilot experiences can generate
+                        images from text descriptions.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Microsoft Copilot help with coding?</summary>
+                    <p>
+                        Yes. Copilot can explain programming concepts,
+                        generate code examples and help investigate errors.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Microsoft Copilot available on mobile?</summary>
+                    <p>
+                        Yes. Copilot can be accessed through supported
+                        mobile apps and web browsers.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Copilot better than ChatGPT?</summary>
+                    <p>
+                        Both tools have different strengths. The better
+                        choice depends on your requirements and workflow.
+                    </p>
+                </details>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 AI HUB. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

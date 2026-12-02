@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grammarly AI – Features, Pricing & Writing Assistant | AI HUB</title>
+    <meta name="description" content="Discover Grammarly AI, an AI writing assistant for grammar checking, spelling, rewriting, tone improvement and professional communication. Explore features and pricing.">
+    <meta name="keywords" content="Grammarly AI, Grammarly writing assistant, grammar checker, AI writing tools, spelling checker, Grammarly pricing">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/grammarly.html">
+
+    <meta property="og:title" content="Grammarly AI – Smart Writing Assistant">
+    <meta property="og:description" content="Explore Grammarly AI features for better grammar, spelling, clarity and professional writing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://muneebrr.github.io/AI-HUB/tools/grammarly.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f9f7;
+            color: #202c27;
+        }
+
+        header {
+            background: #102a21;
+            padding: 13px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #38c99a;
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(56, 201, 154, 0.12);
+            color: #75e0ba;
+            border: 1px solid rgba(56, 201, 154, 0.4);
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #38c99a;
+            color: #102a21;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 85px;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(43, 202, 145, 0.24), transparent 35%),
+                radial-gradient(circle at 80% 70%, rgba(70, 160, 120, 0.19), transparent 35%),
+                linear-gradient(135deg, #102d24, #164635, #10251e);
+            color: white;
+        }
+
+        .grammarly-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .grammarly-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .grammarly-brand span {
+            font-size: 15px;
+            font-weight: 600;
+            color: #8ce6c4;
+            letter-spacing: 0.3px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            line-height: 1.2;
+            letter-spacing: -1.3px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+            color: #c9e2d8;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 11px 24px;
+            background: linear-gradient(135deg, #65e2b5, #26b989);
+            color: #102a21;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 6px 18px rgba(38, 185, 137, 0.23);
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 24px rgba(38, 185, 137, 0.34);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px 18px;
+            border-radius: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #e4eee9;
+            box-shadow: 0 4px 15px rgba(20, 60, 40, 0.035);
+        }
+
+        .section h2 {
+            font-size: 19px;
+            margin-bottom: 14px;
+            color: #168b65;
+            letter-spacing: -0.4px;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            margin: 15px 0 8px;
+            color: #29483a;
+        }
+
+        .section p,
+        .section li {
+            font-size: 13px;
+            line-height: 1.75;
+            color: #60736a;
+        }
+
+        .section ul,
+        .section ol {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .faq {
+            margin: 8px 0;
+            border: 1px solid #e3eee8;
+            border-radius: 10px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq:hover {
+            border-color: #38c99a;
+        }
+
+        .faq details summary {
+            padding: 11px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #29483a;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq details summary::after {
+            content: "+";
+            font-size: 19px;
+            color: #20a879;
+            transition: 0.3s;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            padding: 0 15px 12px;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.7;
+            color: #687b70;
+        }
+
+        .section a {
+            color: #168b65;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a21;
+            color: #adc9bc;
+            padding: 22px 15px;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 10px 5%;
+            }
+
+            header h2 {
+                font-size: 19px;
+            }
+
+            .back-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 55px 18px 65px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero p {
+                font-size: 13px;
+            }
+
+            .grammarly-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            .section {
+                padding: 16px 13px;
+            }
+
+            .section h2 {
+                font-size: 17px;
+            }
+
+            .section p,
+            .section li {
+                font-size: 12px;
+            }
+
+            .faq details summary {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>AI HUB</h2>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="hero">
+
+        <div class="grammarly-brand">
+            <img src="https://cdn.simpleicons.org/grammarly/38C99A"
+                 alt="Grammarly Logo">
+            <span>Grammarly AI</span>
+        </div>
+
+        <h1>Write Better with AI</h1>
+
+        <p>
+            Grammarly AI helps you improve your writing with grammar corrections,
+            spelling suggestions, clearer sentences and AI-powered writing
+            assistance for everyday communication.
+        </p>
+
+        <a href="https://www.grammarly.com/" target="_blank"
+           rel="noopener noreferrer" class="btn">
+            Try Grammarly AI →
+        </a>
+
+    </section>
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What is Grammarly AI?</h2>
+            <p>
+                Grammarly is an AI-powered writing assistant designed to help
+                people communicate more clearly and confidently. It checks
+                grammar, spelling, punctuation and sentence structure while
+                suggesting improvements to writing.
+            </p>
+            <p>
+                Its AI features can also help users rewrite sentences, adjust
+                tone, generate drafts and improve professional communication.
+                It is useful for students, professionals, content creators
+                and businesses.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Key Features of Grammarly AI</h2>
+
+            <h3>1. Grammar Checker</h3>
+            <p>Find grammar mistakes and receive suggestions to make your sentences more accurate.</p>
+
+            <h3>2. Spelling and Punctuation</h3>
+            <p>Identify spelling errors, missing punctuation and common writing mistakes.</p>
+
+            <h3>3. AI Writing Assistance</h3>
+            <p>Get help generating drafts, improving paragraphs and developing ideas.</p>
+
+            <h3>4. Sentence Rewriting</h3>
+            <p>Rewrite sentences to make them clearer, shorter, more natural or more professional.</p>
+
+            <h3>5. Tone Suggestions</h3>
+            <p>Understand how your writing may sound and adjust the tone for different audiences.</p>
+
+            <h3>6. Plagiarism Detection</h3>
+            <p>Eligible plans offer plagiarism checking to help users identify text that may match existing online sources.</p>
+
+            <h3>7. Writing Suggestions</h3>
+            <p>Receive recommendations related to clarity, engagement, correctness and delivery.</p>
+        </section>
+
+        <section class="section">
+            <h2>Who Can Use Grammarly AI?</h2>
+            <ul>
+                <li>Students writing assignments and reports.</li>
+                <li>Professionals preparing emails and documents.</li>
+                <li>Content creators writing articles and posts.</li>
+                <li>Job seekers improving CVs and cover letters.</li>
+                <li>Businesses preparing customer communication.</li>
+                <li>Non-native English speakers improving their writing.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>How to Use Grammarly AI</h2>
+            <ol>
+                <li>Visit the official Grammarly website.</li>
+                <li>Create an account or sign in.</li>
+                <li>Open the Grammarly editor or use a supported integration.</li>
+                <li>Paste or write your text.</li>
+                <li>Review grammar and spelling suggestions.</li>
+                <li>Use available AI features to improve your writing.</li>
+                <li>Review the final text before copying or sharing it.</li>
+            </ol>
+        </section>
+
+        <section class="section">
+            <h2>Grammarly AI Pricing</h2>
+            <p>
+                Grammarly offers a free plan and paid subscription options.
+                Available AI features, usage limits and writing tools depend
+                on your selected plan.
+            </p>
+
+            <h3>Free Plan</h3>
+            <p>Provides basic writing assistance, including grammar, spelling and punctuation suggestions.</p>
+
+            <h3>Pro Plan</h3>
+            <p>Offers additional writing improvements, advanced suggestions and expanded AI assistance.</p>
+
+            <h3>Business Solutions</h3>
+            <p>Provides team-oriented writing support and collaboration features for organizations.</p>
+
+            <p style="margin-top:12px;">
+                Check current subscription details at
+                <a href="https://www.grammarly.com/plans" target="_blank"
+                   rel="noopener noreferrer">Grammarly's official pricing page</a>.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Advantages of Grammarly AI</h2>
+            <ul>
+                <li>Helps improve grammar and spelling.</li>
+                <li>Makes professional writing easier.</li>
+                <li>Provides useful sentence suggestions.</li>
+                <li>Can improve clarity and readability.</li>
+                <li>Useful for students and working professionals.</li>
+                <li>Offers a free starting option.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Limitations of Grammarly AI</h2>
+            <ul>
+                <li>Some advanced features require a paid plan.</li>
+                <li>AI suggestions may not always match your intended meaning.</li>
+                <li>It may not fully understand every cultural or technical context.</li>
+                <li>Users should review important documents themselves.</li>
+                <li>It is primarily focused on writing rather than general-purpose AI tasks.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Grammarly AI vs ChatGPT</h2>
+            <p>
+                Grammarly focuses mainly on improving written communication,
+                checking grammar and refining existing text. ChatGPT is a
+                general-purpose AI assistant that can help with conversations,
+                explanations, coding, brainstorming and content creation.
+            </p>
+            <p style="margin-top:10px;">
+                Grammarly is useful for polishing writing, while ChatGPT can
+                support a wider range of tasks.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Grammarly AI free to use?</summary>
+                    <p>Yes. Grammarly offers a free plan with basic writing suggestions. Some advanced features require a paid subscription.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Grammarly correct English grammar?</summary>
+                    <p>Yes. Grammarly can identify many grammar, spelling and punctuation mistakes and suggest corrections.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Grammarly rewrite sentences?</summary>
+                    <p>Yes. Its AI writing features can help rewrite sentences to improve clarity, tone and readability.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Grammarly useful for students?</summary>
+                    <p>Yes. Students can use it to review assignments, improve grammar and make their writing clearer.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Grammarly write emails?</summary>
+                    <p>Grammarly's AI writing assistance can help draft, rewrite and improve professional emails and other messages.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Grammarly better than ChatGPT?</summary>
+                    <p>They serve different purposes. Grammarly specializes in writing improvement, while ChatGPT is a broader AI assistant.</p>
+                </details>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AI HUB. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

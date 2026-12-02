@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Claude AI - Features, Uses & Pricing | AI HUB</title>
+
+    <meta name="description" content="Discover Claude AI by Anthropic. Explore its features, writing abilities, coding assistance, uses, advantages, limitations and pricing.">
+
+    <meta name="keywords" content="Claude AI, Anthropic Claude, Claude chatbot, Claude features, AI writing assistant, AI coding tool">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/claude.html">
+
+    <meta property="og:title" content="Claude AI - Features, Uses & Pricing | AI HUB">
+    <meta property="og:description" content="Learn about Claude AI, its features, practical uses, advantages and limitations.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://muneebrr.github.io/AI-HUB/tools/claude.html">
+    
+
+    <style>
+       
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #172033;
+    line-height: 1.75;
+}
+
+/* HEADER */
+
+
+header {
+    background: #101321;
+    color: white;
+    padding: 11px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+header h2 {
+    color: #ff9b65;
+    font-size: 21px;
+    letter-spacing: 0.5px;
+}
+
+header a {
+    color: #e8eaf2;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #ff9b65;
+}
+
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 110px 20px 100px;
+    color: white;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(255,132,82,0.25), transparent 40%),
+        radial-gradient(ellipse at 85% 80%, rgba(125,77,180,0.28), transparent 40%),
+        linear-gradient(135deg, #101321, #202037 65%, #32243c);
+}
+
+.hero h1 {
+    .hero h1 {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-size: clamp(36px, 5vw, 54px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff, #ffbd91);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+}
+
+.hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #d5d7e2;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* BUTTON */
+
+ 
+    .btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #ff9b65, #ed704b);
+    color: #171321;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 6px 18px rgba(255,132,82,0.22);
+    transition: 0.3s ease;
+}
+
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(255,132,82,0.4);
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 0 22px;
+}
+
+.section {
+    background: white;
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 18px;
+    border: 1px solid #e9eaf0;
+    box-shadow: 0 8px 30px rgba(20,25,45,0.045);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 13px 35px rgba(20,25,45,0.08);
+}
+
+.section h2 {
+    font-size: 25px;
+    color: #b85e39;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+.section p {
+    color: #566174;
+    margin-bottom: 15px;
+}
+
+.section ul {
+    padding-left: 24px;
+}
+
+.section li {
+    margin-bottom: 12px;
+    padding-left: 5px;
+    color: #465166;
+}
+
+.section li::marker {
+    color: #e98558;
+}
+
+/* LINKS */
+
+.section a:not(.btn) {
+    color: #b85e39;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid #e9ad91;
+}
+
+.section a:not(.btn):hover {
+    color: #713c2a;
+}
+
+/* FAQ */
+
+.faq {
+    margin: 8px 0;
+    border: 1px solid #e8e8ed;
+    border-radius: 10px;
+    background: #ffffff;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.faq:hover {
+    border-color: #ff9b65;
+}
+
+.faq details summary {
+    padding: 11px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #252333;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq details summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq details summary::after {
+    content: "+";
+    font-size: 19px;
+    color: #ed704b;
+    transition: 0.3s;
+}
+
+.faq details[open] summary::after {
+    content: "−";
+}
+
+.faq details p {
+    padding: 0 15px 11px;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #666477;
+}
+/* FOOTER */
+
+footer {
+    background: #101321;
+    color: #d4d7e1;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 65px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: #ff9b65;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 600px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    header h2 {
+        font-size: 21px;
+    }
+
+    header a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .container {
+        margin: 35px auto;
+        padding: 0 15px;
+    }
+
+    .section {
+    padding: 18px 16px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.section h2 {
+    font-size: 18px;
+    margin-bottom: 14px;
+    letter-spacing: -0.4px;
+}
+
+.section h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.section p,
+.section li {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.section ul,
+.section ol {
+    padding-left: 20px;
+}
+
+    .btn {
+        padding: 13px 25px;
+    }
+}
+.back-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(255, 155, 101, 0.12);
+    color: #ffad80;
+    border: 1px solid rgba(255, 155, 101, 0.4);
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #ff9b65;
+    color: #171321;
+}
+.claude-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.claude-brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.claude-brand span {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffbd91;
+    letter-spacing: 0.3px;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>AI HUB</h2>
+    <a href="../index.html" class="back-btn">← Back to Home</a>
+</header>
+
+<section class="hero">
+    <div class="claude-brand">
+    <img src="https://cdn.simpleicons.org/claude/CC785C"
+         alt="Claude AI Logo">
+    <span>Claude AI</span>
+</div>
+
+    <p>
+        Explore Claude AI by Anthropic, an artificial intelligence
+        assistant designed to help with writing, learning, coding,
+        analysis and everyday tasks.
+    </p>
+
+    <a href="https://claude.ai/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn">
+        Try Claude AI
+    </a>
+</section>
+
+<main class="container">
+
+    <section class="section">
+        <h2>What is Claude AI?</h2>
+
+        <p>
+            Claude is an AI assistant developed by Anthropic.
+            It can understand natural language instructions and
+            generate responses to help people complete different tasks.
+        </p>
+
+        <p>
+            Users can interact with Claude to write content,
+            summarize information, understand complex topics,
+            analyze documents and get programming assistance.
+            Its available features depend on the model and plan.
+        </p>
+
+        <p>
+            Claude is designed to be helpful, conversational
+            and useful for both personal and professional work.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Key Features of Claude AI</h2>
+
+        <ul>
+            <li>Natural language conversations and question answering.</li>
+            <li>Writing, editing and improving different types of content.</li>
+            <li>Summarizing long documents and text.</li>
+            <li>Explaining programming concepts and helping with code.</li>
+            <li>Analyzing supported documents and uploaded files.</li>
+            <li>Helping users brainstorm ideas and solve problems.</li>
+            <li>Assistance with research and information organization.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>How Can You Use Claude AI?</h2>
+
+        <ul>
+            <li>
+                <strong>Students:</strong>
+                Understand difficult subjects and summarize study material.
+            </li>
+
+            <li>
+                <strong>Writers:</strong>
+                Create drafts, improve grammar and organize ideas.
+            </li>
+
+            <li>
+                <strong>Developers:</strong>
+                Understand code, troubleshoot errors and explore solutions.
+            </li>
+
+            <li>
+                <strong>Businesses:</strong>
+                Prepare reports, organize information and brainstorm ideas.
+            </li>
+
+            <li>
+                <strong>Researchers:</strong>
+                Summarize documents and organize information for further review.
+            </li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Claude AI Pricing</h2>
+
+        <p>
+            Claude offers free access and paid subscription options.
+            Available features, usage limits and subscription prices
+            may vary by plan and region.
+        </p>
+
+        <p>
+            Visit Anthropic's official pricing page to check the
+            latest plans and features before subscribing.
+        </p>
+
+        <a href="https://claude.com/pricing"
+           target="_blank"
+           rel="noopener noreferrer">
+            Check Official Claude Pricing
+        </a>
+    </section>
+
+    <section class="section">
+        <h2>Advantages of Claude AI</h2>
+
+        <ul>
+            <li>Useful for writing and editing content.</li>
+            <li>Can explain complex topics in simpler language.</li>
+            <li>Helps users understand and work with code.</li>
+            <li>Supports document-based tasks where available.</li>
+            <li>Useful for brainstorming and organizing ideas.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Limitations of Claude AI</h2>
+
+        <ul>
+            <li>AI responses may sometimes contain incorrect information.</li>
+            <li>Usage limits can apply, especially on free access.</li>
+            <li>Some tools and features may require a paid plan.</li>
+            <li>It may misunderstand unclear or incomplete instructions.</li>
+            <li>Important information should always be independently verified.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Claude AI vs ChatGPT</h2>
+
+        <p>
+            Claude and ChatGPT are both AI assistants, but they are
+            developed by different companies and offer different
+            models, tools and user experiences.
+        </p>
+
+        <p>
+            Claude is developed by Anthropic, while ChatGPT is
+            developed by OpenAI. Both can assist with writing,
+            learning, coding and problem-solving.
+        </p>
+
+        <p>
+            The best choice depends on your task, preferred features,
+            usage limits and budget.
+        </p>
+
+        <p>
+            <a href="chatgpt.html">Explore our ChatGPT AI guide</a>
+            to compare another popular AI assistant.
+        </p>
+    </section>
+
+    <section class="section">
+       
+    <h2>Frequently Asked Questions About Claude AI</h2>
+
+    <div class="faq">
+        <details>
+            <summary>Is Claude AI free to use?</summary>
+            <p>
+                Yes. Claude offers a free option with usage limits.
+                Paid plans may provide additional features and higher limits.
+            </p>
+        </details>
+    </div>
+
+    <div class="faq">
+        <details>
+            <summary>Who developed Claude AI?</summary>
+            <p>
+                Claude was developed by Anthropic, an artificial
+                intelligence company.
+            </p>
+        </details>
+    </div>
+
+    <div class="faq">
+        <details>
+            <summary>Can Claude AI help with coding?</summary>
+            <p>
+                Yes. Claude can explain programming concepts,
+                generate code examples and help investigate coding errors.
+            </p>
+        </details>
+    </div>
+
+    <div class="faq">
+        <details>
+            <summary>Can Claude summarize documents?</summary>
+            <p>
+                Yes. Claude can summarize supported documents and
+                text, subject to available features and usage limits.
+            </p>
+        </details>
+    </div>
+
+    <div class="faq">
+        <details>
+            <summary>Is Claude AI available on mobile?</summary>
+            <p>
+                Yes. Claude can be accessed through its website
+                and official mobile apps in supported regions.
+            </p>
+        </details>
+    </div>
+
+    <div class="faq">
+        <details>
+            <summary>Is Claude better than ChatGPT?</summary>
+            <p>
+                Both have different strengths. The better option
+                depends on your individual needs and the task you
+                want to complete.
+            </p>
+        </details>
+    </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 AI HUB. All rights reserved.</p>
+    <p><a href="../index.html">Visit AI HUB Homepage</a></p>
+</footer>
+
+</body>
+</html>

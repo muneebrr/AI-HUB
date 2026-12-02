@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Google Gemini AI - Features, Uses & Pricing | AI HUB</title>
+
+    <meta name="description" content="Explore Google Gemini AI, its features, uses, pricing, advantages and limitations. Learn how Google's AI assistant can help with writing, research and productivity.">
+
+    <meta name="keywords" content="Google Gemini AI, Gemini features, Gemini pricing, Google AI assistant, Gemini uses">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/gemini.html">
+
+    <meta property="og:title" content="Google Gemini AI - Features, Uses & Pricing">
+    <meta property="og:description" content="Discover Google Gemini AI and explore its features, uses and pricing.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            background: #f5f6fa;
+            color: #252333;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+
+        header {
+            background: #101321;
+            color: white;
+            padding: 11px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        header h2 {
+            color: #8b7bff;
+            font-size: 21px;
+            letter-spacing: 0.5px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(139,123,255,0.12);
+            color: #b7aaff;
+            border: 1px solid rgba(139,123,255,0.4);
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #8b7bff;
+            color: white;
+        }
+
+        /* HERO */
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 85px;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(82,120,255,0.22), transparent 35%),
+                radial-gradient(circle at 80% 70%, rgba(173,103,255,0.22), transparent 35%),
+                linear-gradient(135deg, #101321, #1d2140);
+            color: white;
+        }
+
+        .gemini-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .gemini-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .gemini-brand span {
+            font-size: 15px;
+            font-weight: 600;
+            color: #c2b7ff;
+            letter-spacing: 0.3px;
+        }
+
+        .hero p {
+            max-width: 690px;
+            margin: 0 auto;
+            color: #d0d1e2;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 10px 22px;
+            background: linear-gradient(135deg, #8b7bff, #537cff);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 6px 18px rgba(111,112,255,0.25);
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 24px rgba(111,112,255,0.35);
+        }
+
+        /* MAIN CONTENT */
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 18px 16px;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            background: white;
+            box-shadow: 0 5px 22px rgba(25,30,60,0.045);
+            border: 1px solid #ededf2;
+        }
+
+        .section h2 {
+            font-size: 18px;
+            margin-bottom: 14px;
+            letter-spacing: -0.4px;
+            color: #252333;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            margin-bottom: 9px;
+        }
+
+        .section p,
+        .section li {
+            font-size: 13px;
+            line-height: 1.65;
+            color: #626174;
+        }
+
+        .section ul,
+        .section ol {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .section a {
+            color: #7462ed;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        /* FAQ ACCORDION */
+
+        .faq {
+            margin: 8px 0;
+            border: 1px solid #e8e8ed;
+            border-radius: 10px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq:hover {
+            border-color: #8b7bff;
+        }
+
+        .faq details summary {
+            padding: 11px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #252333;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq details summary::after {
+            content: "+";
+            font-size: 19px;
+            color: #7462ed;
+            transition: 0.3s;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            padding: 0 15px 11px;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.6;
+            color: #666477;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #101321;
+            color: #bfc0d0;
+            text-align: center;
+            padding: 22px 15px;
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 10px 5%;
+            }
+
+            header h2 {
+                font-size: 18px;
+            }
+
+            .back-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 55px 18px 65px;
+            }
+
+            .hero p {
+                font-size: 13px;
+            }
+
+            .gemini-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            .section {
+                padding: 16px 13px;
+            }
+
+            .section h2 {
+                font-size: 17px;
+            }
+
+            .section p,
+            .section li {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <h2>AI HUB</h2>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="gemini-brand">
+            <img src="https://cdn.simpleicons.org/googlegemini/8B7BFF"
+                 alt="Google Gemini AI Logo">
+            <span>Google Gemini AI</span>
+        </div>
+
+        <p>
+            Explore Google Gemini, Google's AI assistant designed
+            to help with writing, research, learning, coding,
+            brainstorming and everyday tasks.
+        </p>
+
+        <a href="https://gemini.google.com/" target="_blank"
+           rel="noopener noreferrer" class="btn">
+            Try Gemini AI →
+        </a>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What is Google Gemini AI?</h2>
+
+            <p>
+                Google Gemini is an artificial intelligence assistant
+                developed by Google. It can understand and generate
+                text, work with images and support different tasks
+                such as writing, learning, research and coding.
+                Gemini is designed to help users find information,
+                explore ideas and improve productivity.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Key Features of Google Gemini</h2>
+
+            <ul>
+                <li><strong>AI Writing:</strong> Helps create emails, articles, summaries and other written content.</li>
+
+                <li><strong>Research Assistance:</strong> Helps explore topics and understand complex information.</li>
+
+                <li><strong>Image Understanding:</strong> Can analyze images and answer questions about visual content.</li>
+
+                <li><strong>Coding Support:</strong> Helps explain programming concepts and generate code examples.</li>
+
+                <li><strong>Brainstorming:</strong> Helps develop ideas, plans and creative concepts.</li>
+
+                <li><strong>Google Ecosystem:</strong> Certain Gemini features can work with supported Google services.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>How Can You Use Google Gemini?</h2>
+
+            <p>Here are some practical ways to use Gemini:</p>
+
+            <ul>
+                <li>Write emails, applications and professional messages.</li>
+                <li>Understand difficult educational topics.</li>
+                <li>Generate ideas for websites and projects.</li>
+                <li>Get help with programming and debugging.</li>
+                <li>Summarize text and supported documents.</li>
+                <li>Plan daily tasks and organize your work.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Google Gemini Pricing</h2>
+
+            <p>
+                Google Gemini offers free access with certain usage
+                limits. Google also provides paid AI plans with
+                additional features and higher usage limits.
+                Availability and pricing may vary by country and plan.
+            </p>
+
+            <p style="margin-top: 12px;">
+                Check the latest plans on the
+                <a href="https://one.google.com/about/google-ai-plans/"
+                   target="_blank" rel="noopener noreferrer">
+                    Official Google AI Plans page
+                </a>.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Advantages of Google Gemini</h2>
+
+            <ul>
+                <li>Useful for writing and everyday productivity.</li>
+                <li>Supports different types of tasks.</li>
+                <li>Can help explain complex topics.</li>
+                <li>Offers a free option.</li>
+                <li>Integrates with supported Google services.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Limitations of Google Gemini</h2>
+
+            <ul>
+                <li>AI-generated information can sometimes be incorrect.</li>
+                <li>Some advanced features require a paid plan.</li>
+                <li>Usage limits may apply.</li>
+                <li>Availability of features can vary by region.</li>
+                <li>Important information should always be verified.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Google Gemini vs ChatGPT</h2>
+
+            <p>
+                Google Gemini and ChatGPT are both popular AI assistants.
+                Gemini is closely connected with Google's ecosystem,
+                while ChatGPT offers its own set of writing, research,
+                coding and productivity features. The best choice
+                depends on your personal needs and the tasks you perform.
+            </p>
+
+            <p style="margin-top: 12px;">
+                Read our
+                <a href="chatgpt.html">ChatGPT AI guide</a>
+                to explore another popular AI assistant.
+            </p>
+        </section>
+
+        <!-- FAQ SECTION -->
+
+        <section class="section">
+            <h2>Frequently Asked Questions About Google Gemini</h2>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Google Gemini free to use?</summary>
+                    <p>
+                        Yes. Gemini offers a free option. Paid plans
+                        provide additional features and higher usage limits.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Who developed Google Gemini?</summary>
+                    <p>
+                        Google developed Gemini through its AI research
+                        teams, including Google DeepMind.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Gemini help with coding?</summary>
+                    <p>
+                        Yes. Gemini can explain programming concepts,
+                        generate code examples and help investigate errors.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Gemini understand images?</summary>
+                    <p>
+                        Yes. Supported Gemini models can analyze images
+                        and answer questions about their contents.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Google Gemini available on mobile?</summary>
+                    <p>
+                        Yes. Gemini is available through supported mobile
+                        apps and web browsers, depending on region.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Gemini better than ChatGPT?</summary>
+                    <p>
+                        Both tools have different strengths. The better
+                        choice depends on your requirements and workflow.
+                    </p>
+                </details>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 AI HUB. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

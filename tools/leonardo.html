@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leonardo AI – AI Image Generator, Features & Pricing | AI HUB</title>
+    <meta name="description" content="Discover Leonardo AI, an AI image generation platform for creating artwork, illustrations, game assets and realistic visuals. Explore its features, pricing and capabilities.">
+    <meta name="keywords" content="Leonardo AI, Leonardo AI image generator, AI art generator, AI image creation, Leonardo features, AI tools">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/leonardo.html">
+
+    <meta property="og:title" content="Leonardo AI – AI Image Generator">
+    <meta property="og:description" content="Explore Leonardo AI for creating images, artwork, illustrations and creative designs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://muneebrr.github.io/AI-HUB/tools/leonardo.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f7f6fb;
+            color: #29253a;
+        }
+
+        header {
+            background: #171326;
+            padding: 13px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #a78bfa;
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(167, 139, 250, 0.12);
+            color: #c7b4ff;
+            border: 1px solid rgba(167, 139, 250, 0.4);
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #a78bfa;
+            color: #171326;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 85px;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(155, 93, 255, 0.28), transparent 35%),
+                radial-gradient(circle at 80% 70%, rgba(100, 85, 230, 0.23), transparent 35%),
+                linear-gradient(135deg, #21163d, #30204f, #17172f);
+            color: white;
+        }
+
+        .leonardo-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .leonardo-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .leonardo-brand span {
+            font-size: 15px;
+            font-weight: 600;
+            color: #d0b9ff;
+            letter-spacing: 0.3px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            line-height: 1.2;
+            letter-spacing: -1.3px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+            color: #d6cce9;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 11px 24px;
+            background: linear-gradient(135deg, #c1a4ff, #8d69ec);
+            color: #201539;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 6px 18px rgba(157, 112, 255, 0.25);
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 24px rgba(157, 112, 255, 0.35);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px 18px;
+            border-radius: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #e9e4f2;
+            box-shadow: 0 4px 15px rgba(45, 25, 80, 0.035);
+        }
+
+        .section h2 {
+            font-size: 19px;
+            margin-bottom: 14px;
+            color: #7950c9;
+            letter-spacing: -0.4px;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            margin: 15px 0 8px;
+            color: #39304e;
+        }
+
+        .section p,
+        .section li {
+            font-size: 13px;
+            line-height: 1.75;
+            color: #706980;
+        }
+
+        .section ul,
+        .section ol {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .faq {
+            margin: 8px 0;
+            border: 1px solid #e9e3f2;
+            border-radius: 10px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq:hover {
+            border-color: #a78bfa;
+        }
+
+        .faq details summary {
+            padding: 11px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #39304e;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq details summary::after {
+            content: "+";
+            font-size: 19px;
+            color: #9168dc;
+            transition: 0.3s;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            padding: 0 15px 12px;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.7;
+            color: #746d83;
+        }
+
+        .section a {
+            color: #7950c9;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background: #171326;
+            color: #b9b0cb;
+            padding: 22px 15px;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 10px 5%;
+            }
+
+            header h2 {
+                font-size: 19px;
+            }
+
+            .back-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 55px 18px 65px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero p {
+                font-size: 13px;
+            }
+
+            .leonardo-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            .section {
+                padding: 16px 13px;
+            }
+
+            .section h2 {
+                font-size: 17px;
+            }
+
+            .section p,
+            .section li {
+                font-size: 12px;
+            }
+
+            .faq details summary {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>AI HUB</h2>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="hero">
+
+        <div class="leonardo-brand">
+            <img src="https://www.google.com/s2/favicons?domain=leonardo.ai&sz=128"
+                 alt="Leonardo AI Logo">
+            <span>Leonardo AI</span>
+        </div>
+
+        <h1>Turn Your Imagination into Art</h1>
+
+        <p>
+            Leonardo AI is a creative AI platform that helps you generate
+            images, digital artwork, illustrations and visual concepts
+            from simple text prompts.
+        </p>
+
+        <a href="https://leonardo.ai/" target="_blank"
+           rel="noopener noreferrer" class="btn">
+            Try Leonardo AI →
+        </a>
+
+    </section>
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What is Leonardo AI?</h2>
+            <p>
+                Leonardo AI is an AI-powered creative platform designed
+                for generating and editing visual content. Users can describe
+                an image in text and use AI models to create artwork,
+                illustrations, realistic images and creative concepts.
+            </p>
+            <p>
+                It is useful for digital artists, designers, game developers,
+                content creators and anyone who wants to turn ideas into
+                visual content without starting from scratch.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Key Features of Leonardo AI</h2>
+
+            <h3>1. AI Image Generation</h3>
+            <p>Create images from text descriptions using different AI models and visual styles.</p>
+
+            <h3>2. Image Editing</h3>
+            <p>Use supported AI editing tools to modify images and improve existing artwork.</p>
+
+            <h3>3. Image-to-Image Generation</h3>
+            <p>Use an existing image as a visual reference to guide new creative outputs.</p>
+
+            <h3>4. AI Canvas</h3>
+            <p>Work on visual compositions with supported canvas-based editing and generation tools.</p>
+
+            <h3>5. Custom AI Models</h3>
+            <p>Explore available models and settings to create visuals suited to different artistic styles.</p>
+
+            <h3>6. Upscaling and Enhancement</h3>
+            <p>Use supported enhancement tools to improve image quality and detail.</p>
+
+            <h3>7. Creative Asset Generation</h3>
+            <p>Generate artwork, illustrations, concept art and visual assets for different projects.</p>
+        </section>
+
+        <section class="section">
+            <h2>What Can You Create with Leonardo AI?</h2>
+            <ul>
+                <li>Digital paintings and AI artwork.</li>
+                <li>Realistic and artistic images.</li>
+                <li>Fantasy and science-fiction illustrations.</li>
+                <li>Game characters and environment concepts.</li>
+                <li>Product and advertising visuals.</li>
+                <li>Social media graphics.</li>
+                <li>Creative design references.</li>
+                <li>Concept art for personal projects.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>How to Use Leonardo AI</h2>
+            <ol>
+                <li>Visit the official Leonardo AI website.</li>
+                <li>Create an account or sign in.</li>
+                <li>Open the image generation tool.</li>
+                <li>Write a detailed description of the image you want.</li>
+                <li>Select an available model and suitable settings.</li>
+                <li>Generate your image and review the results.</li>
+                <li>Use available editing tools or download your creation.</li>
+            </ol>
+        </section>
+
+        <section class="section">
+            <h2>Leonardo AI Pricing</h2>
+            <p>
+                Leonardo AI offers different subscription options. Available
+                features, generation limits and access to advanced tools
+                depend on the selected plan and current pricing.
+            </p>
+
+            <h3>Free Access</h3>
+            <p>Users can explore selected image generation features with applicable daily usage limits.</p>
+
+            <h3>Paid Plans</h3>
+            <p>Paid subscriptions may offer higher generation limits, additional features and more creative control.</p>
+
+            <h3>Business and Professional Use</h3>
+            <p>Additional options may be available for professional workflows and teams.</p>
+
+            <p style="margin-top:12px;">
+                Check the latest details on
+                <a href="https://leonardo.ai/pricing/" target="_blank"
+                   rel="noopener noreferrer">Leonardo AI's official pricing page</a>.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Advantages of Leonardo AI</h2>
+            <ul>
+                <li>Creates images from simple text prompts.</li>
+                <li>Offers multiple creative styles and models.</li>
+                <li>Useful for artists and content creators.</li>
+                <li>Can speed up visual brainstorming.</li>
+                <li>Provides image editing and enhancement tools.</li>
+                <li>Offers options for beginners and experienced creators.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Limitations of Leonardo AI</h2>
+            <ul>
+                <li>Some advanced features require a paid subscription.</li>
+                <li>AI-generated images may contain visual errors.</li>
+                <li>Results depend heavily on the quality of prompts.</li>
+                <li>Generation limits may apply to free users.</li>
+                <li>Some outputs may require manual editing.</li>
+                <li>Commercial usage rights depend on the applicable plan and terms.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Leonardo AI vs Canva AI</h2>
+            <p>
+                Leonardo AI focuses mainly on generating detailed images,
+                artwork and creative visual assets. Canva AI focuses on
+                accessible graphic design, presentations, templates and
+                everyday visual content creation.
+            </p>
+            <p style="margin-top:10px;">
+                Leonardo is useful for creating original AI artwork, while
+                Canva is convenient for turning visuals into finished designs.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Leonardo AI free to use?</summary>
+                    <p>Leonardo AI offers free access with applicable usage limits. Paid plans provide additional features and higher limits.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Leonardo AI generate realistic images?</summary>
+                    <p>Yes. It offers models and settings designed for realistic image generation as well as many artistic styles.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can beginners use Leonardo AI?</summary>
+                    <p>Yes. Beginners can start by entering simple text prompts and experimenting with the available image generation settings.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Leonardo AI create game characters?</summary>
+                    <p>Yes. It can help generate character concepts, environments and other visual assets for creative and game development projects.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can I edit images with Leonardo AI?</summary>
+                    <p>Yes. The platform provides supported AI-assisted image editing and enhancement features.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Leonardo AI good for designers?</summary>
+                    <p>Yes. Designers can use it for inspiration, concept art, visual exploration and creating assets for projects.</p>
+                </details>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AI HUB. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

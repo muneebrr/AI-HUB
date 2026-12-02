@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Canva AI – Features, Magic Studio & Pricing | AI HUB</title>
+    <meta name="description" content="Explore Canva AI and Magic Studio. Discover AI design tools, image generation, presentations, features, pricing and how to create designs with Canva.">
+    <meta name="keywords" content="Canva AI, Canva Magic Studio, AI design tools, Canva features, AI image generator, Canva pricing">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/canva.html">
+
+    <meta property="og:title" content="Canva AI – AI Design Tools & Magic Studio">
+    <meta property="og:description" content="Discover Canva AI tools for designing, creating images, presentations and visual content.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://muneebrr.github.io/AI-HUB/tools/canva.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f7f7fc;
+            color: #26233b;
+        }
+
+        header {
+            background: #17152d;
+            padding: 13px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #a18aff;
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(161, 138, 255, 0.12);
+            color: #c0adff;
+            border: 1px solid rgba(161, 138, 255, 0.4);
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #a18aff;
+            color: #17152d;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 85px;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(150, 90, 255, 0.27), transparent 35%),
+                radial-gradient(circle at 80% 70%, rgba(55, 145, 255, 0.24), transparent 35%),
+                linear-gradient(135deg, #21164d, #29205e, #171b43);
+            color: white;
+        }
+
+        .canva-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .canva-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .canva-brand span {
+            font-size: 15px;
+            font-weight: 600;
+            color: #c6b7ff;
+            letter-spacing: 0.3px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            line-height: 1.2;
+            letter-spacing: -1.3px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+            color: #d7d2f2;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 11px 24px;
+            background: linear-gradient(135deg, #b59aff, #7a74ff);
+            color: #17152d;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 6px 18px rgba(137, 116, 255, 0.25);
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 24px rgba(137, 116, 255, 0.35);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px 18px;
+            border-radius: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #e9e6f3;
+            box-shadow: 0 4px 15px rgba(40, 30, 80, 0.035);
+        }
+
+        .section h2 {
+            font-size: 19px;
+            margin-bottom: 14px;
+            color: #7253ce;
+            letter-spacing: -0.4px;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            margin: 15px 0 8px;
+            color: #332c50;
+        }
+
+        .section p,
+        .section li {
+            font-size: 13px;
+            line-height: 1.75;
+            color: #69657c;
+        }
+
+        .section ul,
+        .section ol {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .faq {
+            margin: 8px 0;
+            border: 1px solid #e8e3f3;
+            border-radius: 10px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq:hover {
+            border-color: #9277e9;
+        }
+
+        .faq details summary {
+            padding: 11px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #332c50;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq details summary::after {
+            content: "+";
+            font-size: 19px;
+            color: #8265dc;
+            transition: 0.3s;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            padding: 0 15px 12px;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.7;
+            color: #706b83;
+        }
+
+        .section a {
+            color: #7253ce;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background: #17152d;
+            color: #b7b1ce;
+            padding: 22px 15px;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 10px 5%;
+            }
+
+            header h2 {
+                font-size: 19px;
+            }
+
+            .back-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 55px 18px 65px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero p {
+                font-size: 13px;
+            }
+
+            .canva-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            .section {
+                padding: 16px 13px;
+            }
+
+            .section h2 {
+                font-size: 17px;
+            }
+
+            .section p,
+            .section li {
+                font-size: 12px;
+            }
+
+            .faq details summary {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>AI HUB</h2>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="hero">
+
+        <div class="canva-brand">
+            <img src="https://logoapi.sh/canva.com.svg"
+                 alt="Canva AI Logo">
+            <span>Canva AI</span>
+        </div>
+
+        <h1>Bring Your Creative Ideas to Life</h1>
+
+        <p>
+            Canva AI combines easy-to-use design tools with artificial
+            intelligence to help you create graphics, presentations,
+            images and visual content.
+        </p>
+
+        <a href="https://www.canva.com/" target="_blank"
+           rel="noopener noreferrer" class="btn">
+            Try Canva AI →
+        </a>
+
+    </section>
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What is Canva AI?</h2>
+            <p>
+                Canva is an online graphic design platform that helps people
+                create visual content without needing advanced design skills.
+                Its AI-powered features make it easier to generate designs,
+                edit images, write content and build presentations.
+            </p>
+            <p>
+                Canva's Magic Studio brings several AI-powered creative tools
+                together, making the platform useful for students, creators,
+                businesses and everyday users.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Key Features of Canva AI</h2>
+
+            <h3>1. Magic Design</h3>
+            <p>Generate design suggestions and layouts from a prompt or uploaded content.</p>
+
+            <h3>2. Magic Write</h3>
+            <p>Get help generating text, writing ideas, summaries and marketing content.</p>
+
+            <h3>3. AI Image Generation</h3>
+            <p>Create visual concepts and images from text prompts using supported AI tools.</p>
+
+            <h3>4. Magic Edit</h3>
+            <p>Make changes to selected parts of an image with AI-assisted editing features.</p>
+
+            <h3>5. Magic Eraser</h3>
+            <p>Remove unwanted objects or distractions from images using supported editing tools.</p>
+
+            <h3>6. AI Presentations</h3>
+            <p>Get help creating presentation layouts and visual content for different topics.</p>
+
+            <h3>7. Background Remover</h3>
+            <p>Remove image backgrounds to create clean product photos, graphics and other designs.</p>
+        </section>
+
+        <section class="section">
+            <h2>What Can You Create with Canva AI?</h2>
+            <ul>
+                <li>Social media posts and stories.</li>
+                <li>YouTube thumbnails and channel graphics.</li>
+                <li>Business presentations and slides.</li>
+                <li>Posters, flyers and invitations.</li>
+                <li>Marketing materials and advertisements.</li>
+                <li>Logos and brand-related graphics.</li>
+                <li>Educational designs and infographics.</li>
+                <li>Documents and visual reports.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>How to Use Canva AI</h2>
+            <ol>
+                <li>Visit the official Canva website.</li>
+                <li>Create an account or sign in.</li>
+                <li>Open the design type you want to create.</li>
+                <li>Explore available AI tools in Magic Studio.</li>
+                <li>Enter a prompt or upload your content.</li>
+                <li>Customize the generated design.</li>
+                <li>Download or share your finished creation.</li>
+            </ol>
+        </section>
+
+        <section class="section">
+            <h2>Canva AI Pricing</h2>
+            <p>
+                Canva provides a free plan and paid subscription options.
+                Access to AI tools, usage limits and premium design features
+                depends on the selected plan and current availability.
+            </p>
+
+            <h3>Canva Free</h3>
+            <p>Includes basic design tools, templates and access to selected AI features with applicable limits.</p>
+
+            <h3>Canva Pro</h3>
+            <p>Offers additional premium content, design features and expanded access to certain AI tools.</p>
+
+            <h3>Canva Teams and Other Plans</h3>
+            <p>Additional plans may provide collaboration, administration and team-focused features.</p>
+
+            <p style="margin-top:12px;">
+                Check current plans at
+                <a href="https://www.canva.com/pricing/" target="_blank"
+                   rel="noopener noreferrer">Canva's official pricing page</a>.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Advantages of Canva AI</h2>
+            <ul>
+                <li>Easy-to-use interface for beginners.</li>
+                <li>Helps create designs without advanced skills.</li>
+                <li>Offers many templates and design elements.</li>
+                <li>AI tools can speed up creative tasks.</li>
+                <li>Useful for social media and business content.</li>
+                <li>Works through a web browser and supported apps.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Limitations of Canva AI</h2>
+            <ul>
+                <li>Some features require a paid subscription.</li>
+                <li>AI-generated images and text may need editing.</li>
+                <li>AI usage limits can apply depending on your plan.</li>
+                <li>Professional designs may still require manual adjustments.</li>
+                <li>Some advanced editing options are less flexible than specialist software.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Canva AI vs Adobe Photoshop</h2>
+            <p>
+                Canva AI focuses on accessible design, ready-made templates
+                and quick creative workflows. Adobe Photoshop provides more
+                detailed image editing and professional control over individual
+                design elements.
+            </p>
+            <p style="margin-top:10px;">
+                Canva is a convenient starting point for beginners and everyday
+                content creation, while Photoshop is useful for advanced
+                image-editing workflows.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Canva AI free to use?</summary>
+                    <p>Canva has a free plan with access to selected AI features. Some advanced features and higher usage limits may require a paid plan.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>What is Canva Magic Studio?</summary>
+                    <p>Magic Studio is Canva's collection of AI-powered creative tools designed to help users generate, edit and improve visual content.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can Canva AI generate images?</summary>
+                    <p>Yes. Canva offers AI-powered image generation features that can create visual content from text prompts.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can beginners use Canva AI?</summary>
+                    <p>Yes. Canva is designed to be beginner-friendly, and its templates and AI tools make many design tasks easier.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can I create a presentation with Canva AI?</summary>
+                    <p>Yes. Canva provides presentation tools and AI-assisted features that can help generate layouts and presentation content.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is Canva AI good for business?</summary>
+                    <p>Yes. Businesses can use Canva to create social media graphics, marketing materials, presentations and other visual content.</p>
+                </details>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AI HUB. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

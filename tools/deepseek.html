@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeepSeek AI – Features, Pricing & How to Use | AI HUB</title>
+    <meta name="description" content="Explore DeepSeek AI, its powerful language models, coding capabilities, features, pricing, advantages and limitations. Discover DeepSeek on AI HUB.">
+    <meta name="keywords" content="DeepSeek AI, DeepSeek chatbot, DeepSeek R1, DeepSeek V3, AI coding assistant, AI tools">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/deepseek.html">
+
+    <meta property="og:title" content="DeepSeek AI – Features, Pricing & Guide">
+    <meta property="og:description" content="Discover DeepSeek AI and explore its features, uses and capabilities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://muneebrr.github.io/AI-HUB/tools/deepseek.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f8fc;
+            color: #202b3b;
+        }
+
+        header {
+            background: #101a2a;
+            padding: 13px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #5b9dff;
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(91, 157, 255, 0.12);
+            color: #8dbaff;
+            border: 1px solid rgba(91, 157, 255, 0.4);
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #5b9dff;
+            color: #101a2a;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 85px;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(48, 119, 226, 0.27), transparent 35%),
+                radial-gradient(circle at 80% 70%, rgba(55, 160, 255, 0.18), transparent 35%),
+                linear-gradient(135deg, #101d32, #142c4c, #101a2a);
+            color: white;
+        }
+
+        .deepseek-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .deepseek-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .deepseek-brand span {
+            font-size: 15px;
+            font-weight: 600;
+            color: #9bc4ff;
+            letter-spacing: 0.3px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            line-height: 1.2;
+            letter-spacing: -1.3px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+            color: #c6d5e9;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 11px 24px;
+            background: linear-gradient(135deg, #79b5ff, #4388ec);
+            color: #0c1c32;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            box-shadow: 0 6px 18px rgba(70, 139, 237, 0.25);
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 24px rgba(70, 139, 237, 0.35);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px 18px;
+            border-radius: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #e5ebf3;
+            box-shadow: 0 4px 15px rgba(20, 45, 80, 0.035);
+        }
+
+        .section h2 {
+            font-size: 19px;
+            margin-bottom: 14px;
+            color: #286bc0;
+            letter-spacing: -0.4px;
+        }
+
+        .section h3 {
+            font-size: 15px;
+            margin: 15px 0 8px;
+            color: #273b55;
+        }
+
+        .section p,
+        .section li {
+            font-size: 13px;
+            line-height: 1.75;
+            color: #607087;
+        }
+
+        .section ul,
+        .section ol {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .faq {
+            margin: 8px 0;
+            border: 1px solid #e3eaf3;
+            border-radius: 10px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq:hover {
+            border-color: #5b9dff;
+        }
+
+        .faq details summary {
+            padding: 11px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #273b55;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq details summary::after {
+            content: "+";
+            font-size: 19px;
+            color: #4388ec;
+            transition: 0.3s;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            padding: 0 15px 12px;
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.7;
+            color: #66758a;
+        }
+
+        .section a {
+            color: #286bc0;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background: #101a2a;
+            color: #aabbd1;
+            padding: 22px 15px;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 10px 5%;
+            }
+
+            header h2 {
+                font-size: 19px;
+            }
+
+            .back-btn {
+                padding: 7px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 55px 18px 65px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero p {
+                font-size: 13px;
+            }
+
+            .deepseek-brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                margin: 22px auto;
+                padding: 0 13px;
+            }
+
+            .section {
+                padding: 16px 13px;
+            }
+
+            .section h2 {
+                font-size: 17px;
+            }
+
+            .section p,
+            .section li {
+                font-size: 12px;
+            }
+
+            .faq details summary {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>AI HUB</h2>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="hero">
+
+        <div class="deepseek-brand">
+            <img src="https://cdn.simpleicons.org/deepseek/5B9DFF"
+                 alt="DeepSeek AI Logo">
+            <span>DeepSeek AI</span>
+        </div>
+
+        <h1>Explore the Power of AI</h1>
+
+        <p>
+            DeepSeek is an artificial intelligence platform known for its
+            language models, reasoning capabilities, coding assistance
+            and conversational AI experience.
+        </p>
+
+        <a href="https://chat.deepseek.com/" target="_blank"
+           rel="noopener noreferrer" class="btn">
+            Try DeepSeek AI →
+        </a>
+
+    </section>
+
+    <main class="container">
+
+        <section class="section">
+            <h2>What is DeepSeek AI?</h2>
+            <p>
+                DeepSeek is an AI company that develops large language models
+                and AI-powered tools. Its models can understand questions,
+                generate text, assist with programming and help users solve
+                different problems.
+            </p>
+            <p>
+                DeepSeek has gained attention for its reasoning-focused models
+                and its work on efficient AI systems. Users can interact with
+                its chatbot through the official website or explore its models
+                through other supported platforms.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Key Features of DeepSeek AI</h2>
+
+            <h3>1. AI Chat Assistant</h3>
+            <p>Ask questions, get explanations, generate ideas and have natural conversations with the AI assistant.</p>
+
+            <h3>2. Reasoning Capabilities</h3>
+            <p>Reasoning-focused models are designed to work through complex questions and multi-step problems.</p>
+
+            <h3>3. Coding Assistance</h3>
+            <p>DeepSeek can help write code, explain programming concepts, identify errors and suggest improvements.</p>
+
+            <h3>4. Content Generation</h3>
+            <p>Generate drafts, summaries, outlines, emails and other types of written content.</p>
+
+            <h3>5. Mathematical Problem Solving</h3>
+            <p>Use supported models to explore mathematical questions and understand problem-solving steps.</p>
+
+            <h3>6. Open Model Ecosystem</h3>
+            <p>DeepSeek publishes models and related resources that developers can explore and use under their respective licences and terms.</p>
+        </section>
+
+        <section class="section">
+            <h2>Popular DeepSeek Models</h2>
+
+            <h3>DeepSeek-V3</h3>
+            <p>A general-purpose language model designed for tasks such as conversation, writing, reasoning and coding.</p>
+
+            <h3>DeepSeek-R1</h3>
+            <p>A reasoning-focused model developed to handle complex questions and multi-step problem solving.</p>
+
+            <h3>DeepSeek Coder</h3>
+            <p>A family of models focused on programming-related tasks, code generation and code understanding.</p>
+
+            <p style="margin-top:12px;">
+                Model availability and versions may change. Visit the
+                <a href="https://www.deepseek.com/" target="_blank"
+                   rel="noopener noreferrer">official DeepSeek website</a>
+                for current information.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>How Can You Use DeepSeek AI?</h2>
+            <ol>
+                <li>Visit the official DeepSeek chat website.</li>
+                <li>Create an account or sign in if required.</li>
+                <li>Enter your question in the chat box.</li>
+                <li>Review the response and ask follow-up questions.</li>
+                <li>Use it for learning, writing, coding or general assistance.</li>
+            </ol>
+        </section>
+
+        <section class="section">
+            <h2>DeepSeek AI Pricing</h2>
+            <p>
+                DeepSeek's chatbot has offered free access to users, although
+                availability, usage limits and features can change. API access
+                for developers may have separate usage-based pricing.
+            </p>
+
+            <h3>Chat Access</h3>
+            <p>Users can explore the official chatbot without necessarily purchasing a subscription.</p>
+
+            <h3>API Access</h3>
+            <p>Developers can explore API access and applicable model pricing for integrating DeepSeek into applications.</p>
+
+            <p style="margin-top:12px;">
+                Check the latest details at the
+                <a href="https://api-docs.deepseek.com/" target="_blank"
+                   rel="noopener noreferrer">official DeepSeek API documentation</a>.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Advantages of DeepSeek AI</h2>
+            <ul>
+                <li>Useful for general questions and explanations.</li>
+                <li>Offers coding and programming assistance.</li>
+                <li>Includes reasoning-focused AI models.</li>
+                <li>Can help with writing and content generation.</li>
+                <li>Provides resources for developers to explore.</li>
+                <li>Offers an accessible chatbot experience.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Limitations of DeepSeek AI</h2>
+            <ul>
+                <li>AI responses can sometimes be incorrect.</li>
+                <li>Complex answers may need independent verification.</li>
+                <li>Features and availability can vary by region and platform.</li>
+                <li>Some advanced model capabilities require technical knowledge.</li>
+                <li>Users should avoid entering confidential or sensitive information.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>DeepSeek AI vs ChatGPT</h2>
+            <p>
+                DeepSeek and ChatGPT are both AI assistants that can answer
+                questions, generate content and help with coding. DeepSeek is
+                known for its reasoning-focused models and developer resources.
+                ChatGPT offers a broad assistant experience with a range of
+                tools and capabilities.
+            </p>
+            <p style="margin-top:10px;">
+                The best option depends on your requirements, preferred features
+                and the tasks you want to complete.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <details>
+                    <summary>Is DeepSeek AI free to use?</summary>
+                    <p>DeepSeek has offered free access to its chatbot. API services and other features may have separate pricing or usage limits.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can DeepSeek AI write code?</summary>
+                    <p>Yes. DeepSeek can generate code, explain programming concepts, help debug errors and suggest improvements.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>What is DeepSeek R1?</summary>
+                    <p>DeepSeek-R1 is a reasoning-focused AI model designed to work through complex questions and multi-step problems.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Is DeepSeek better than ChatGPT?</summary>
+                    <p>Both have different strengths. The right choice depends on your tasks, preferred features and individual experience.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Can students use DeepSeek?</summary>
+                    <p>Yes. Students can use it to understand concepts, explore topics and get study assistance. Always verify important information.</p>
+                </details>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>Does DeepSeek support multiple languages?</summary>
+                    <p>DeepSeek models can work with multiple languages, but response quality may vary depending on the language and task.</p>
+                </details>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AI HUB. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
