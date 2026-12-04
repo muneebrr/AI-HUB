@@ -50,8 +50,24 @@
 
 .articles-section h2 {
     color: #172033;
-    font-size: 28px;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    margin-bottom: 12px;
+}
+
+.articles-section > .container > p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
     margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .articles-section h2 {
+        font-size: 26px;
+    }
 }
 
 .articles-section p {
@@ -69,8 +85,17 @@
 
 .articles-section h3 {
     color: #087f5b;
-    font-size: 19px;
-    margin-bottom: 10px;
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.articles-section .article-card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 14px;
 }
 
 .articles-section a {
@@ -80,6 +105,37 @@
     font-size: 14px;
     font-weight: 700;
     text-decoration: none;
+}
+/* PREMIUM ARTICLE GRID */
+
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.articles-section .article-card {
+    margin-top: 0;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+    transition: all 0.3s ease;
+}
+
+.articles-section .article-card:hover {
+    transform: translateY(-6px);
+    border-color: #10b981;
+    box-shadow: 0 14px 30px rgba(16, 185, 129, 0.12);
+}
+
+@media (max-width: 768px) {
+    .articles-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
 }
 </style>
 <body>
@@ -262,20 +318,21 @@
 <section class="articles-section">
     <div class="container">
         <h2>AI Guides & Comparisons</h2>
-
+        
         <p>
             Explore helpful guides to choose and use the best AI tools.
         </p>
-
+        
+        <div class="articles-grid">
         <div class="article-card">
             <h3>ChatGPT vs Claude: Which AI Tool Is Better in 2026?</h3>
-
+            
             <p>
                 Compare ChatGPT and Claude features, pricing,
                 writing, coding and productivity to find the right
                 AI assistant for your needs.
             </p>
-
+            
             <a href="articles/chatgpt-vs-claude.html">
                 Read Full Comparison →
             </a>
@@ -317,6 +374,7 @@
     <a href="articles/best-ai-tools-for-small-businesses.html">
         Read Full Guide →
     </a>
+</div>
 </div>
     </div>
 </section>
