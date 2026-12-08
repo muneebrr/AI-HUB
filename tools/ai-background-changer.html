@@ -1,0 +1,841 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08111f">
+<title>AI Background Changer | AI HUB</title>
+<meta name="description" content="Remove image backgrounds with AI, create professional product photos, change backgrounds and download high-quality images for free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#08111f;
+  --panel:#101c2d;
+  --panel2:#142238;
+  --border:rgba(255,255,255,.09);
+  --text:#edf4ff;
+  --muted:#91a2b9;
+  --green:#25d69a;
+  --green2:#12b981;
+  --radius:17px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:radial-gradient(ellipse at 50% -20%,#17304b 0%,transparent 48%),var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  min-height:100vh;
+}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.navbar{
+  height:74px;border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 5%;background:rgba(8,17,31,.88);
+  backdrop-filter:blur(16px);position:sticky;top:0;z-index:20;
+}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:white}
+.brand-icon{
+  width:38px;height:38px;border-radius:12px;
+  display:grid;place-items:center;background:linear-gradient(135deg,#25d69a,#087e65);
+  color:#061b16;font-size:21px;font-weight:900;
+}
+.brand-name{font:800 17px Manrope,sans-serif;letter-spacing:-.5px}
+.brand-name span{color:var(--green)}
+.nav-right{display:flex;align-items:center;gap:17px}
+.nav-link{color:#aebdd0;text-decoration:none;font-size:13px}
+.nav-pill{
+  background:rgba(37,214,154,.1);border:1px solid rgba(37,214,154,.25);
+  color:var(--green);padding:8px 13px;border-radius:30px;font-size:12px;font-weight:700;
+}
+.hero{text-align:center;padding:43px 20px 27px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:7px 12px;border:1px solid rgba(37,214,154,.22);
+  border-radius:30px;background:rgba(37,214,154,.07);
+  color:var(--green);font-size:11px;font-weight:700;letter-spacing:1px;
+  text-transform:uppercase;margin-bottom:17px;
+}
+.hero h1{
+  font:800 clamp(30px,5vw,49px) Manrope,sans-serif;
+  letter-spacing:-2px;line-height:1.15;
+}
+.hero h1 span{
+  background:linear-gradient(90deg,#32e2aa,#8af0c9);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);font-size:14px;line-height:1.7;max-width:600px;margin:13px auto 0}
+.workspace{
+  max-width:1380px;margin:0 auto;padding:12px 24px 60px;
+  display:grid;grid-template-columns:260px minmax(0,1fr) 285px;gap:17px;
+  align-items:start;
+}
+.panel{
+  background:linear-gradient(155deg,rgba(20,34,56,.96),rgba(13,25,42,.97));
+  border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;
+}
+.panel-head{padding:17px 17px 13px;border-bottom:1px solid var(--border)}
+.panel-head h3{font:700 13px Manrope,sans-serif}
+.panel-head p{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.5}
+.panel-body{padding:16px}
+.upload-zone{
+  min-height:205px;border:1.5px dashed rgba(37,214,154,.4);
+  border-radius:14px;background:rgba(37,214,154,.035);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:17px;transition:.2s;
+}
+.upload-zone.dragover{background:rgba(37,214,154,.12);border-color:var(--green)}
+.upload-icon{
+  width:52px;height:52px;border-radius:16px;
+  display:grid;place-items:center;background:rgba(37,214,154,.12);
+  font-size:25px;margin-bottom:13px;
+}
+.upload-zone strong{font-size:13px}
+.upload-zone p{font-size:11px;color:var(--muted);margin:7px 0 13px}
+.primary-btn{
+  border:0;border-radius:10px;padding:11px 16px;
+  background:linear-gradient(135deg,#30dfa7,#12b981);
+  color:#052017;font-size:12px;font-weight:800;
+  box-shadow:0 5px 20px rgba(18,185,129,.15);transition:.2s;
+}
+.primary-btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.secondary-btn{
+  border:1px solid var(--border);background:#192940;color:#dce8f8;
+  border-radius:9px;padding:9px 12px;font-size:11px;font-weight:600;
+}
+.full{width:100%}
+.file-info{
+  display:none;margin-top:13px;padding:11px;border-radius:10px;
+  background:rgba(255,255,255,.045);font-size:11px;color:#cbd7e7;
+  overflow-wrap:anywhere;
+}
+.file-info strong{color:var(--green)}
+.ai-button{
+  width:100%;margin-top:14px;padding:14px 10px;
+  border:0;border-radius:11px;background:linear-gradient(110deg,#28dca4,#0ca879);
+  color:#041c15;font-weight:800;font-size:13px;
+  box-shadow:0 7px 22px rgba(18,185,129,.16);
+}
+.ai-button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.status{font-size:11px;color:var(--muted);line-height:1.6;margin-top:10px;min-height:18px}
+.progress-track{height:5px;border-radius:10px;background:#24344a;margin-top:9px;overflow:hidden;display:none}
+.progress-fill{height:100%;width:0;background:var(--green);transition:width .25s}
+.privacy-note{
+  margin-top:16px;padding:11px;border-radius:10px;
+  background:rgba(37,214,154,.06);border:1px solid rgba(37,214,154,.12);
+  color:#9db9b1;font-size:10px;line-height:1.6;
+}
+.privacy-note b{color:var(--green)}
+.center-panel{min-width:0}
+.canvas-toolbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding:13px 15px;border-bottom:1px solid var(--border);
+}
+.toolbar-title{font-size:12px;font-weight:700}
+.toolbar-actions{display:flex;gap:7px;flex-wrap:wrap}
+.preview-stage{
+  min-height:480px;padding:20px;display:flex;align-items:center;justify-content:center;
+  background-color:#0c1727;
+  background-image:linear-gradient(45deg,#142238 25%,transparent 25%),
+  linear-gradient(-45deg,#142238 25%,transparent 25%),
+  linear-gradient(45deg,transparent 75%,#142238 75%),
+  linear-gradient(-45deg,transparent 75%,#142238 75%);
+  background-size:22px 22px;background-position:0 0,0 11px,11px -11px,-11px 0;
+}
+.empty-state{text-align:center;max-width:310px}
+.empty-art{
+  width:95px;height:95px;border-radius:27px;margin:0 auto 19px;
+  display:grid;place-items:center;font-size:40px;
+  background:linear-gradient(145deg,#1b3950,#12283d);
+  border:1px solid rgba(255,255,255,.08);
+}
+.empty-state h3{font:700 16px Manrope,sans-serif}
+.empty-state p{color:var(--muted);font-size:11px;line-height:1.7;margin-top:8px}
+#previewCanvas{
+  display:none;max-width:100%;max-height:570px;
+  object-fit:contain;border-radius:5px;
+  box-shadow:0 15px 45px rgba(0,0,0,.35);
+}
+.canvas-footer{
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:12px 15px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:10px;
+}
+.control-section{padding:16px;border-bottom:1px solid var(--border)}
+.control-section:last-child{border:0}
+.section-title{
+  display:flex;align-items:center;justify-content:space-between;
+  font:700 11px Manrope,sans-serif;margin-bottom:13px;
+}
+.section-title small{color:var(--muted);font:500 10px 'DM Sans'}
+.color-row{display:flex;gap:8px;flex-wrap:wrap}
+.swatch{
+  width:31px;height:31px;border-radius:9px;border:2px solid transparent;
+  outline:1px solid transparent;transition:.15s;
+}
+.swatch.active{border-color:#fff;outline:2px solid var(--green)}
+.swatch.white{background:#fff}
+.swatch.black{background:#111}
+.swatch.grey{background:#8995a5}
+.swatch.blue{background:#b9d8f5}
+.swatch.cream{background:#eee2ca}
+.swatch.green{background:#c3e8d3}
+.swatch.pink{background:#f2d4df}
+.bg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.bg-preset{
+  height:48px;border:1px solid var(--border);border-radius:9px;
+  background:#192a40;position:relative;overflow:hidden;
+}
+.bg-preset.active{outline:2px solid var(--green);border-color:transparent}
+.bg-preset span{
+  position:absolute;bottom:4px;left:0;right:0;text-align:center;
+  font-size:8px;color:#fff;text-shadow:0 1px 3px #000;
+}
+.preset-studio{background:linear-gradient(140deg,#e6edf2,#a8b9c7)}
+.preset-warm{background:linear-gradient(140deg,#f7e6ce,#d6b28b)}
+.preset-dark{background:linear-gradient(140deg,#354253,#111820)}
+.preset-mint{background:linear-gradient(140deg,#e0f5e9,#91cdb1)}
+.preset-sky{background:linear-gradient(140deg,#d9ecff,#8cb6df)}
+.preset-lavender{background:linear-gradient(140deg,#eee5ff,#b9a4dc)}
+.field-label{display:block;font-size:10px;color:var(--muted);margin-bottom:7px}
+.color-input{
+  width:100%;height:37px;border:1px solid var(--border);
+  background:#17283e;border-radius:8px;padding:4px;cursor:pointer;
+}
+.custom-upload{margin-top:9px}
+.custom-upload input{display:none}
+.range-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}
+.range-row label{font-size:10px;color:#c3d0e1}
+.range-row output{font-size:10px;color:var(--green);font-weight:700}
+input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
+.range-group{margin-top:15px}
+.select-input,.number-input{
+  width:100%;padding:10px;background:#17283e;color:#e8f1fc;
+  border:1px solid var(--border);border-radius:8px;font-size:11px;outline:none;
+}
+.dimension-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;margin-top:13px}
+.toggle-row label{font-size:11px;color:#c3d0e1}
+.toggle{position:relative;width:35px;height:19px}
+.toggle input{opacity:0;width:0;height:0}
+.toggle span{position:absolute;inset:0;border-radius:20px;background:#34445a;cursor:pointer;transition:.2s}
+.toggle span:before{
+  content:"";position:absolute;width:13px;height:13px;left:3px;top:3px;
+  background:white;border-radius:50%;transition:.2s;
+}
+.toggle input:checked+span{background:var(--green2)}
+.toggle input:checked+span:before{transform:translateX(16px)}
+.download-area{padding:16px}
+.download-area .primary-btn{margin-top:9px}
+.download-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.how-section{max-width:1100px;margin:0 auto 55px;padding:0 24px}
+.how-section h2{text-align:center;font:800 24px Manrope,sans-serif;margin-bottom:22px}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.how-card{
+  padding:20px;background:var(--panel);border:1px solid var(--border);
+  border-radius:14px;
+}
+.how-card .num{color:var(--green);font:800 22px Manrope}
+.how-card h3{font-size:13px;margin:9px 0 6px}
+.how-card p{font-size:11px;color:var(--muted);line-height:1.7}
+footer{text-align:center;padding:23px;border-top:1px solid var(--border);color:var(--muted);font-size:11px}
+footer span{color:var(--green)}
+@media(max-width:1100px){
+ .workspace{grid-template-columns:230px minmax(0,1fr)}
+ .right-panel{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+ .right-panel .panel-head{grid-column:1/-1}
+ .right-panel .download-area{grid-column:1/-1}
+}
+@media(max-width:720px){
+ .navbar{height:64px;padding:0 17px}
+ .nav-link{display:none}
+ .hero{padding:32px 17px 20px}
+ .hero h1{letter-spacing:-1.3px}
+ .workspace{display:flex;flex-direction:column;padding:10px 12px 40px}
+ .workspace>*,.right-panel{width:100%}
+ .right-panel{display:block}
+ .preview-stage{min-height:320px;padding:12px}
+ #previewCanvas{max-height:400px}
+ .how-grid{grid-template-columns:1fr}
+ .how-section{padding:0 13px}
+ .canvas-toolbar{align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="../index.html" class="brand">
+    <div class="brand-icon">✦</div>
+    <div class="brand-name">AI <span>HUB</span></div>
+  </a>
+  <div class="nav-right">
+    <a class="nav-link" href="../index.html"> Back to Home</a>
+    <div class="nav-pill">✦ AI PHOTO STUDIO</div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">✦ AI POWERED IMAGE EDITOR</div>
+  <h1>AI Background <span>Changer</span></h1>
+  <p>Remove backgrounds, create beautiful product photos and transform your images into professional visuals in seconds.</p>
+</header>
+
+<main class="workspace">
+
+  <section class="panel">
+    <div class="panel-head">
+      <h3>01  Upload Image</h3>
+      <p>Choose a product photo to get started</p>
+    </div>
+    <div class="panel-body">
+      <div class="upload-zone" id="dropZone">
+        <div class="upload-icon">↑</div>
+        <strong>Drop your image here</strong>
+        <p>or browse files from your device</p>
+        <button class="primary-btn" id="browseBtn">Choose Image</button>
+        <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp" hidden>
+        <p style="margin:12px 0 0">JPG, PNG or WebP · Max 15 MB</p>
+      </div>
+
+      <div class="file-info" id="fileInfo"></div>
+
+      <button class="ai-button" id="removeBtn" disabled>✦ Remove Background with AI</button>
+      <div class="status" id="status">Upload an image to activate AI background removal.</div>
+      <div class="progress-track" id="progressTrack">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="privacy-note">
+        <b>ðŸ”’ Privacy first</b><br>
+        Your image is processed locally in your browser. It is not uploaded to our server.
+      </div>
+
+      <button class="secondary-btn full" id="resetBtn" style="margin-top:12px"> Start Over</button>
+    </div>
+  </section>
+
+  <section class="panel center-panel">
+    <div class="canvas-toolbar">
+      <div class="toolbar-title">02  Live Preview</div>
+      <div class="toolbar-actions">
+        <button class="secondary-btn" id="beforeBtn" disabled>View Original</button>
+        <button class="secondary-btn" id="afterBtn" disabled>View Result</button>
+      </div>
+    </div>
+
+    <div class="preview-stage">
+      <div class="empty-state" id="emptyState">
+        <div class="empty-art"></div>
+        <h3>Your creative workspace</h3>
+        <p>Upload an image and remove its background to start creating professional product photos.</p>
+      </div>
+      <canvas id="previewCanvas"></canvas>
+    </div>
+
+    <div class="canvas-footer">
+      <span id="canvasInfo">No image selected</span>
+      <span> Live editing preview</span>
+    </div>
+    <div class="control-section">
+      <div class="section-title">Export Settings</div>
+      <label class="field-label">Image dimensions</label>
+      <select class="select-input" id="sizeSelect">
+        <option value="original">Original image size</option>
+        <option value="1080">1080 × 1080  Social</option>
+        <option value="1600">1600 × 1600  Product</option>
+        <option value="2000">2000 × 2000  High resolution</option>
+      </select>
+      <div class="range-group">
+        <label class="field-label">Download format</label>
+        <select class="select-input" id="formatSelect">
+          <option value="image/png">PNG  Transparent support</option>
+          <option value="image/jpeg">JPG  Smaller file</option>
+          <option value="image/webp">WebP  Modern format</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="download-area">
+      <button class="primary-btn full" id="downloadBtn" disabled> Download Edited Image</button>
+      <div class="download-row">
+        <button class="secondary-btn" id="downloadPng" disabled>PNG</button>
+        <button class="secondary-btn" id="downloadJpg" disabled>JPG</button>
+      </div>
+      <div class="status">High-quality export. No watermark added.</div>
+    </div>
+
+  </section>
+
+  <aside class="panel right-panel">
+    <div class="panel-head">
+      <h3>03  Customize Design</h3>
+      <p>Choose a background and fine-tune your photo</p>
+    </div>
+
+    <div class="control-section">
+      <div class="section-title">Background Color <small>Solid colors</small></div>
+      <div class="color-row">
+        <button class="swatch white active" data-color="#ffffff" title="White"></button>
+        <button class="swatch black" data-color="#111827" title="Dark"></button>
+        <button class="swatch grey" data-color="#d5dce5" title="Grey"></button>
+        <button class="swatch blue" data-color="#c7e2ff" title="Blue"></button>
+        <button class="swatch cream" data-color="#f1e5d1" title="Cream"></button>
+        <button class="swatch green" data-color="#c9ead8" title="Green"></button>
+        <button class="swatch pink" data-color="#f3dce5" title="Pink"></button>
+      </div>
+      <div style="margin-top:14px">
+        <label class="field-label">Custom color</label>
+        <input type="color" id="customColor" class="color-input" value="#ffffff">
+      </div>
+    </div>
+
+    <div class="control-section">
+      <div class="section-title">Professional Backgrounds <small>Presets</small></div>
+      <div class="bg-grid">
+        <button class="bg-preset preset-studio active" data-preset="studio"><span>Studio</span></button>
+        <button class="bg-preset preset-warm" data-preset="warm"><span>Warm</span></button>
+        <button class="bg-preset preset-dark" data-preset="dark"><span>Luxury</span></button>
+        <button class="bg-preset preset-mint" data-preset="mint"><span>Fresh</span></button>
+        <button class="bg-preset preset-sky" data-preset="sky"><span>Sky</span></button>
+        <button class="bg-preset preset-lavender" data-preset="lavender"><span>Soft</span></button>
+      </div>
+      <label class="field-label" style="margin-top:14px">Upload your own background</label>
+      <label class="secondary-btn full custom-upload" style="display:block;text-align:center">
+        + Choose Background Image
+        <input type="file" id="bgInput" accept="image/jpeg,image/png,image/webp">
+      </label>
+    </div>
+
+    <div class="control-section">
+      <div class="section-title">Image Effects <small>Fine tuning</small></div>
+
+      <div class="range-group">
+        <div class="range-row"><label>Brightness</label><output id="brightnessVal">100%</output></div>
+        <input type="range" id="brightness" min="50" max="150" value="100">
+      </div>
+      <div class="range-group">
+        <div class="range-row"><label>Contrast</label><output id="contrastVal">100%</output></div>
+        <input type="range" id="contrast" min="50" max="150" value="100">
+      </div>
+      <div class="range-group">
+        <div class="range-row"><label>Saturation</label><output id="saturationVal">100%</output></div>
+        <input type="range" id="saturation" min="0" max="180" value="100">
+      </div>
+      <div class="range-group">
+        <div class="range-row"><label>Shadow strength</label><output id="shadowVal">35%</output></div>
+        <input type="range" id="shadow" min="0" max="100" value="35">
+      </div>
+      <div class="toggle-row">
+        <label>Enable product shadow</label>
+        <label class="toggle"><input type="checkbox" id="shadowToggle" checked><span></span></label>
+      </div>
+      <button class="secondary-btn full" id="adjustReset" style="margin-top:14px">Reset Adjustments</button>
+    </div>
+
+  </aside>
+</main>
+
+<section class="how-section">
+  <h2>Professional Photos in Three Steps</h2>
+  <div class="how-grid">
+    <div class="how-card">
+      <div class="num">01</div>
+      <h3>Upload Your Product</h3>
+      <p>Select an image from your device. We support JPG, PNG and WebP formats.</p>
+    </div>
+    <div class="how-card">
+      <div class="num">02</div>
+      <h3>Remove & Customize</h3>
+      <p>Use AI to remove the background, then choose colors, presets and shadow effects.</p>
+    </div>
+    <div class="how-card">
+      <div class="num">03</div>
+      <h3>Download Your Image</h3>
+      <p>Export your edited product photo in PNG, JPG or WebP format.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Made for creators and online sellers · <span>AI HUB</span>
+</footer>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+
+const imageInput = $("imageInput");
+const bgInput = $("bgInput");
+const canvas = $("previewCanvas");
+const ctx = canvas.getContext("2d");
+
+let originalFile = null;
+let originalImage = null;
+let cutoutImage = null;
+let customBackground = null;
+let originalUrl = null;
+let cutoutUrl = null;
+let backgroundUrl = null;
+let backgroundMode = "color";
+let backgroundColor = "#ffffff";
+let backgroundPreset = "studio";
+let showingOriginal = false;
+let isProcessing = false;
+
+const presets = {
+  studio:["#f1f5f8","#cbd5df"],
+  warm:["#f8ead7","#d7b58d"],
+  dark:["#3d4b5e","#111827"],
+  mint:["#e4f5eb","#9bcfb3"],
+  sky:["#e1f1ff","#91bce4"],
+  lavender:["#f0eaff","#bba9dc"]
+};
+
+function setStatus(message){ $("status").textContent = message; }
+
+function setProgress(value){
+  $("progressTrack").style.display = "block";
+  $("progressFill").style.width = Math.max(0,Math.min(100,value)) + "%";
+}
+
+function updateButtons(){
+  const hasImage = !!originalImage;
+  const hasCutout = !!cutoutImage;
+  $("removeBtn").disabled = !hasImage || isProcessing;
+  $("downloadBtn").disabled = !hasCutout;
+  $("downloadPng").disabled = !hasCutout;
+  $("downloadJpg").disabled = !hasCutout;
+  $("beforeBtn").disabled = !hasImage;
+  $("afterBtn").disabled = !hasCutout;
+}
+
+function loadImage(url){
+  return new Promise((resolve,reject)=>{
+    const img = new Image();
+    img.onload = ()=>resolve(img);
+    img.onerror = reject;
+    img.src = url;
+  });
+}
+
+function selectImage(file){
+  if(!file) return;
+  if(!["image/jpeg","image/png","image/webp"].includes(file.type)){
+    setStatus("Please select a JPG, PNG or WebP image.");
+    return;
+  }
+  if(file.size > 15*1024*1024){
+    setStatus("Image is larger than 15 MB. Please choose a smaller image.");
+    return;
+  }
+
+  if(originalUrl) URL.revokeObjectURL(originalUrl);
+  if(cutoutUrl) URL.revokeObjectURL(cutoutUrl);
+  originalFile = file;
+  originalUrl = URL.createObjectURL(file);
+  cutoutImage = null;
+  cutoutUrl = null;
+  showingOriginal = true;
+
+  loadImage(originalUrl).then(img=>{
+    originalImage = img;
+    $("fileInfo").style.display = "block";
+    $("fileInfo").innerHTML =
+      "<strong>Image ready</strong><br>"+file.name+"<br>"+
+      img.naturalWidth+" × "+img.naturalHeight+" px · "+
+      (file.size/1024/1024).toFixed(2)+" MB";
+    $("emptyState").style.display = "none";
+    canvas.style.display = "block";
+    $("canvasInfo").textContent = img.naturalWidth+" × "+img.naturalHeight+" px";
+    setStatus("Image loaded. Click Remove Background with AI.");
+    updateButtons();
+    render();
+  }).catch(()=>{
+    setStatus("Could not load this image. Please try another file.");
+  });
+}
+
+$("browseBtn").addEventListener("click",()=>imageInput.click());
+imageInput.addEventListener("change",e=>selectImage(e.target.files[0]));
+
+const dropZone = $("dropZone");
+dropZone.addEventListener("dragover",e=>{
+  e.preventDefault();dropZone.classList.add("dragover");
+});
+dropZone.addEventListener("dragleave",()=>dropZone.classList.remove("dragover"));
+dropZone.addEventListener("drop",e=>{
+  e.preventDefault();dropZone.classList.remove("dragover");
+  selectImage(e.dataTransfer.files[0]);
+});
+
+$("removeBtn").addEventListener("click",async()=>{
+  if(!originalFile || isProcessing) return;
+  isProcessing = true;
+  updateButtons();
+  setStatus("Loading AI engine. First use may take a little longer...");
+  setProgress(2);
+
+  try{
+    const module = await import("https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm");
+    const removeBackground = module.default || module.removeBackground;
+    if(typeof removeBackground !== "function"){
+      throw new Error("AI library did not initialize correctly.");
+    }
+
+    setStatus("AI is analyzing your image and removing the background...");
+
+    const resultBlob = await removeBackground(originalFile,{
+      debug:true,
+      device:"cpu",
+      proxyToWorker:false,
+      model:"isnet_quint8",
+      output:{format:"image/png",quality:1,type:"foreground"},
+      progress:(key,current,total)=>{
+        if(total>0){
+          const percent = Math.round(current/total*100);
+          setProgress(percent);
+          setStatus("Loading AI resources: "+percent+"%");
+        }
+      }
+    });
+
+    if(cutoutUrl) URL.revokeObjectURL(cutoutUrl);
+    cutoutUrl = URL.createObjectURL(resultBlob);
+    cutoutImage = await loadImage(cutoutUrl);
+    showingOriginal = false;
+    setProgress(100);
+    setStatus("Background removed successfully! Choose a new background.");
+    updateButtons();
+    render();
+  }catch(error){
+    console.error(error);
+    setStatus("AI could not load. Check your internet connection, then refresh and try again. See browser Console for details.");
+  }finally{
+    isProcessing = false;
+    updateButtons();
+  }
+});
+
+function chooseColor(color){
+  backgroundMode = "color";
+  backgroundColor = color;
+  backgroundPreset = null;
+  customBackground = null;
+  document.querySelectorAll(".swatch").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
+  document.querySelectorAll(".bg-preset").forEach(b=>b.classList.remove("active"));
+  render();
+}
+
+document.querySelectorAll(".swatch").forEach(button=>{
+  button.addEventListener("click",()=>chooseColor(button.dataset.color));
+});
+
+$("customColor").addEventListener("input",e=>chooseColor(e.target.value));
+
+document.querySelectorAll(".bg-preset").forEach(button=>{
+  button.addEventListener("click",()=>{
+    backgroundMode = "preset";
+    backgroundPreset = button.dataset.preset;
+    customBackground = null;
+    document.querySelectorAll(".bg-preset").forEach(b=>b.classList.toggle("active",b===button));
+    document.querySelectorAll(".swatch").forEach(b=>b.classList.remove("active"));
+    render();
+  });
+});
+
+bgInput.addEventListener("change",async e=>{
+  const file=e.target.files[0];
+  if(!file) return;
+  if(!file.type.startsWith("image/")){
+    setStatus("Please choose a valid background image.");
+    return;
+  }
+  if(backgroundUrl) URL.revokeObjectURL(backgroundUrl);
+  backgroundUrl=URL.createObjectURL(file);
+  try{
+    customBackground=await loadImage(backgroundUrl);
+    backgroundMode="custom";
+    document.querySelectorAll(".bg-preset,.swatch").forEach(b=>b.classList.remove("active"));
+    setStatus("Custom background loaded.");
+    render();
+  }catch{
+    setStatus("Could not load that background image.");
+  }
+});
+
+function drawBackground(w,h){
+  if(backgroundMode==="custom" && customBackground){
+    const img=customBackground;
+    const scale=Math.max(w/img.width,h/img.height);
+    const dw=img.width*scale,dh=img.height*scale;
+    ctx.drawImage(img,(w-dw)/2,(h-dh)/2,dw,dh);
+    return;
+  }
+  if(backgroundMode==="preset" && presets[backgroundPreset]){
+    const colors=presets[backgroundPreset];
+    const gradient=ctx.createLinearGradient(0,0,w,h);
+    gradient.addColorStop(0,colors[0]);
+    gradient.addColorStop(1,colors[1]);
+    ctx.fillStyle=gradient;
+  }else{
+    ctx.fillStyle=backgroundColor;
+  }
+  ctx.fillRect(0,0,w,h);
+}
+
+function render(){
+  if(!originalImage) return;
+  const source=(showingOriginal || !cutoutImage)?originalImage:cutoutImage;
+  const size=$("sizeSelect").value;
+  let w=source.naturalWidth,h=source.naturalHeight;
+
+  if(size!=="original"){
+    const target=Number(size);
+    const scale=Math.min(target/source.naturalWidth,target/source.naturalHeight);
+    w=Math.round(source.naturalWidth*scale);
+    h=Math.round(source.naturalHeight*scale);
+  }
+
+  canvas.width=w;
+  canvas.height=h;
+  ctx.clearRect(0,0,w,h);
+
+  if(!showingOriginal && cutoutImage){
+    drawBackground(w,h);
+  }
+
+  const brightness=$("brightness").value;
+  const contrast=$("contrast").value;
+  const saturation=$("saturation").value;
+  const shadowEnabled=$("shadowToggle").checked;
+  const shadowStrength=Number($("shadow").value);
+
+  const scale=Math.min(w/source.naturalWidth,h/source.naturalHeight)*.84;
+  const dw=source.naturalWidth*scale;
+  const dh=source.naturalHeight*scale;
+  const x=(w-dw)/2;
+  const y=(h-dh)/2;
+
+  ctx.save();
+  ctx.filter=`brightness(${brightness}%) contrast(${contrast}%) saturate(${saturation}%)`;
+  if(!showingOriginal && cutoutImage && shadowEnabled && shadowStrength>0){
+    ctx.shadowColor=`rgba(0,0,0,${shadowStrength/100})`;
+    ctx.shadowBlur=Math.max(5,w*.018);
+    ctx.shadowOffsetY=Math.max(3,h*.012);
+  }
+  ctx.drawImage(source,x,y,dw,dh);
+  ctx.restore();
+
+  $("canvasInfo").textContent=w+" × "+h+" px";
+}
+
+["brightness","contrast","saturation","shadow"].forEach(id=>{
+  $(id).addEventListener("input",()=>{
+    const value=$(id).value;
+    $(id+"Val").textContent=value+"%";
+    render();
+  });
+});
+$("shadowToggle").addEventListener("change",render);
+$("sizeSelect").addEventListener("change",render);
+
+$("adjustReset").addEventListener("click",()=>{
+  $("brightness").value=100;
+  $("contrast").value=100;
+  $("saturation").value=100;
+  $("shadow").value=35;
+  $("shadowToggle").checked=true;
+  $("brightnessVal").textContent="100%";
+  $("contrastVal").textContent="100%";
+  $("saturationVal").textContent="100%";
+  $("shadowVal").textContent="35%";
+  render();
+});
+
+$("beforeBtn").addEventListener("click",()=>{
+  if(!originalImage)return;
+  showingOriginal=true;
+  render();
+  setStatus("Showing original image.");
+});
+$("afterBtn").addEventListener("click",()=>{
+  if(!cutoutImage)return;
+  showingOriginal=false;
+  render();
+  setStatus("Showing edited result.");
+});
+
+function downloadImage(mime){
+  if(!cutoutImage){
+    setStatus("Remove the background before downloading.");
+    return;
+  }
+  const oldFormat=$("formatSelect").value;
+  const oldShowing=showingOriginal;
+  showingOriginal=false;
+  render();
+  canvas.toBlob(blob=>{
+    if(!blob){
+      setStatus("Export failed. Please try again.");
+      return;
+    }
+    const extension=mime==="image/jpeg"?"jpg":mime==="image/webp"?"webp":"png";
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement("a");
+    a.href=url;
+    a.download="ai-hub-edited-product."+extension;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1500);
+    $("formatSelect").value=oldFormat;
+    showingOriginal=oldShowing;
+    render();
+    setStatus("Your image has been downloaded successfully.");
+  },mime,mime==="image/jpeg"?.94:.95);
+}
+
+$("downloadBtn").addEventListener("click",()=>downloadImage($("formatSelect").value));
+$("downloadPng").addEventListener("click",()=>downloadImage("image/png"));
+$("downloadJpg").addEventListener("click",()=>downloadImage("image/jpeg"));
+
+$("resetBtn").addEventListener("click",()=>{
+  if(originalUrl)URL.revokeObjectURL(originalUrl);
+  if(cutoutUrl)URL.revokeObjectURL(cutoutUrl);
+  if(backgroundUrl)URL.revokeObjectURL(backgroundUrl);
+  originalFile=null;
+  originalImage=null;
+  cutoutImage=null;
+  customBackground=null;
+  originalUrl=null;
+  cutoutUrl=null;
+  backgroundUrl=null;
+  showingOriginal=false;
+  isProcessing=false;
+  canvas.style.display="none";
+  $("emptyState").style.display="block";
+  $("fileInfo").style.display="none";
+  $("progressTrack").style.display="none";
+  $("progressFill").style.width="0";
+  imageInput.value="";
+  bgInput.value="";
+  setStatus("Upload an image to activate AI background removal.");
+  $("canvasInfo").textContent="No image selected";
+  updateButtons();
+});
+
+updateButtons();
+</script>
+</body>
+</html>
+
+<style>
+.center-panel .download-area{padding:10px 16px 14px;max-width:520px;margin:0 auto;width:100%}
+.center-panel .download-area .primary-btn{max-width:260px;margin:8px auto;display:block;padding:9px 14px;font-size:12px}
+.center-panel .download-row{justify-content:center;gap:8px}
+.center-panel .download-row button{min-width:66px;padding:7px 12px;font-size:11px}
+.center-panel .download-area .status{font-size:10px;text-align:center}
+</style>
