@@ -1,7 +1,8 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" type="image/png" href="../assets/ai-hub-favicon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#08111f">
@@ -616,12 +617,12 @@ footer a { color: var(--green); text-decoration: none; }
 <nav class="navbar">
     <div class="container nav-inner">
         <a class="logo" href="../index.html">AI <span>HUB</span></a>
-        <a class="back-link" href="../index.html">← Back to Home</a>
+        <a class="back-link" href="../index.html">â† Back to Home</a>
     </div>
 </nav>
 
 <header class="hero container">
-    <div class="eyebrow">✦ FREE ONLINE PDF TOOL</div>
+    <div class="eyebrow">âœ¦ FREE ONLINE PDF TOOL</div>
     <h1>Images to <span>PDF</span> Converter</h1>
     <p>Turn your JPG, PNG and WebP images into a professional PDF document. Combine multiple images, customize your pages and download instantly.</p>
 </header>
@@ -637,7 +638,7 @@ footer a { color: var(--green); text-decoration: none; }
     </div>
 
     <div class="upload-zone" id="uploadZone" role="button" tabindex="0" aria-label="Choose images to convert">
-        <div class="upload-icon">↑</div>
+        <div class="upload-icon">â†‘</div>
         <h3>Drop your images here</h3>
         <p>or choose images from your device</p>
         <span class="browse-text">Browse Images</span>
@@ -714,7 +715,7 @@ footer a { color: var(--green); text-decoration: none; }
     </label>
 
     <div class="action-row">
-        <button class="primary-btn" id="convertBtn" type="button">Convert & Download PDF →</button>
+        <button class="primary-btn" id="convertBtn" type="button">Convert & Download PDF â†’</button>
         <button class="secondary-btn" id="previewBtn" type="button">Preview PDF</button>
     </div>
 
@@ -723,7 +724,7 @@ footer a { color: var(--green); text-decoration: none; }
     <div class="preview-section" id="previewSection">
         <div class="preview-header">
             <h3>PDF Preview</h3>
-            <button class="small-action" id="closePreviewBtn" type="button">Close Preview ×</button>
+            <button class="small-action" id="closePreviewBtn" type="button">Close Preview Ã—</button>
         </div>
         <iframe class="preview-frame" id="previewFrame" title="Generated PDF preview"></iframe>
     </div>
@@ -733,17 +734,17 @@ footer a { color: var(--green); text-decoration: none; }
 
 <section class="features">
     <div class="feature-card">
-        <div class="feature-icon">⚡</div>
+        <div class="feature-icon">âš¡</div>
         <h3>Fast Conversion</h3>
         <p>Convert multiple images into a PDF document in just a few clicks.</p>
     </div>
     <div class="feature-card">
-        <div class="feature-icon">🔒</div>
+        <div class="feature-icon">ðŸ”’</div>
         <h3>Private & Secure</h3>
         <p>Your images are processed locally in your browser, not uploaded to our server.</p>
     </div>
     <div class="feature-card">
-        <div class="feature-icon">📄</div>
+        <div class="feature-icon">ðŸ“„</div>
         <h3>Custom PDF Pages</h3>
         <p>Choose page sizes, orientation, margins and image placement.</p>
     </div>
@@ -823,7 +824,7 @@ footer a { color: var(--green); text-decoration: none; }
 
 <footer>
     <div class="container">
-        <p>© 2026 <a href="../index.html">AI HUB</a>. Free online tools for everyone.</p>
+        <p>Â© 2026 <a href="../index.html">AI HUB</a>. Free online tools for everyone.</p>
     </div>
 </footer>
 
@@ -934,7 +935,7 @@ function renderFiles() {
 
         const handle = document.createElement('div');
         handle.className = 'drag-handle';
-        handle.textContent = '⠿';
+        handle.textContent = 'â ¿';
         handle.title = 'Drag to reorder';
 
         const image = document.createElement('img');
@@ -954,7 +955,7 @@ function renderFiles() {
 
         const number = document.createElement('span');
         number.className = 'file-number';
-        number.textContent = 'PAGE ' + (index + 1) + ' · ';
+        number.textContent = 'PAGE ' + (index + 1) + ' Â· ';
 
         size.append(number, document.createTextNode(formatSize(item.file.size)));
         info.append(name, size);
@@ -962,7 +963,7 @@ function renderFiles() {
         const remove = document.createElement('button');
         remove.className = 'remove-file';
         remove.type = 'button';
-        remove.textContent = '×';
+        remove.textContent = 'Ã—';
         remove.title = 'Remove image';
         remove.setAttribute('aria-label', 'Remove ' + item.file.name);
 
@@ -1292,7 +1293,7 @@ document.querySelectorAll('.faq-question').forEach(button => {
         const item = button.closest('.faq-item');
         item.classList.toggle('active');
         button.querySelector('span:last-child').textContent =
-            item.classList.contains('active') ? '−' : '+';
+            item.classList.contains('active') ? 'âˆ’' : '+';
     });
 });
 
