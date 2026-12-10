@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -209,8 +209,8 @@
 
         .main-layout {
             display: grid;
-            grid-template-columns: minmax(0, 1fr) 275px;
-            gap: 35px;
+            grid-template-columns: minmax(0, 1fr) 225px;
+            gap: 28px;
             align-items: start;
             padding: 55px 0 80px;
         }
@@ -389,14 +389,14 @@
         }
 
         .sidebar-card {
-            padding: 24px;
+            padding: 18px;
             margin-bottom: 20px;
         }
 
         .sidebar-card h3 {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 17px;
-            margin-bottom: 15px;
+            font-size: 16px;
+            margin-bottom: 12px;
             color: var(--dark);
         }
 
@@ -559,6 +559,38 @@
 
     .tool-card figure img {
         max-height: 320px;
+    }
+}
+/* Smooth image hover lift and zoom effect */
+.tool-card figure {
+    position: relative;
+    z-index: 1;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.tool-card figure img {
+    transition: transform 0.35s ease;
+}
+
+.tool-card figure:hover {
+    z-index: 10;
+    transform: translateY(-8px) scale(1.025);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.16);
+}
+
+.tool-card figure:hover img {
+    transform: scale(1.025);
+}
+
+/* Disable hover movement on touch devices */
+@media (hover: none) {
+    .tool-card figure:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .tool-card figure:hover img {
+        transform: none;
     }
 }
 </style>
@@ -2048,6 +2080,7 @@
 
 </body>
 </html>
+
 
 
 
