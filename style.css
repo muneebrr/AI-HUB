@@ -573,7 +573,8 @@ select {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 .footer-content p {
@@ -716,9 +717,12 @@ select {
     }
 
     .footer-content {
-        flex-direction: column;
-        text-align: center;
-    }
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 
 }
 
@@ -754,4 +758,20 @@ select {
         padding: 10px;
     }
 
+}
+
+/* Homepage footer link spacing */
+.footer-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .footer-links {
+        justify-content: center;
+        gap: 20px;
+    }
 }

@@ -1,4 +1,4 @@
-﻿
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -270,17 +270,17 @@ footer span{color:var(--green)}
 
 <nav class="navbar">
   <a href="../index.html" class="brand">
-    <div class="brand-icon">✦</div>
+    <div class="brand-icon">&#10022;</div>
     <div class="brand-name">AI <span>HUB</span></div>
   </a>
   <div class="nav-right">
     <a class="nav-link" href="../index.html"> Back to Home</a>
-    <div class="nav-pill">✦ AI PHOTO STUDIO</div>
+    <div class="nav-pill">&#10022; AI PHOTO STUDIO</div>
   </div>
 </nav>
 
 <header class="hero">
-  <div class="eyebrow">✦ AI POWERED IMAGE EDITOR</div>
+  <div class="eyebrow">&#10022; AI POWERED IMAGE EDITOR</div>
   <h1>AI Background <span>Removal</span></h1>
   <p>Remove backgrounds, create beautiful product photos and transform your images into professional visuals in seconds.</p>
 </header>
@@ -294,24 +294,24 @@ footer span{color:var(--green)}
     </div>
     <div class="panel-body">
       <div class="upload-zone" id="dropZone">
-        <div class="upload-icon">↑</div>
+        <div class="upload-icon">&#8593;</div>
         <strong>Drop your image here</strong>
         <p>or browse files from your device</p>
         <button class="primary-btn" id="browseBtn">Choose Image</button>
         <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp" hidden>
-        <p style="margin:12px 0 0">JPG, PNG or WebP · Max 15 MB</p>
+        <p style="margin:12px 0 0">JPG, PNG or WebP Ã‚Â· Max 15 MB</p>
       </div>
 
       <div class="file-info" id="fileInfo"></div>
 
-      <button class="ai-button" id="removeBtn" disabled>✦ Remove Background with AI</button>
+      <button class="ai-button" id="removeBtn" disabled>&#10022; Remove Background with AI</button>
       <div class="status" id="status">Upload an image to activate AI background removal.</div>
       <div class="progress-track" id="progressTrack">
         <div class="progress-fill" id="progressFill"></div>
       </div>
 
       <div class="privacy-note">
-        <b>ðŸ”’ Privacy first</b><br>
+        <b>&#128274; Privacy first</b><br>
         Your image is processed locally in your browser. It is not uploaded to our server.
       </div>
 
@@ -346,9 +346,9 @@ footer span{color:var(--green)}
       <label class="field-label">Image dimensions</label>
       <select class="select-input" id="sizeSelect">
         <option value="original">Original image size</option>
-        <option value="1080">1080 × 1080  Social</option>
-        <option value="1600">1600 × 1600  Product</option>
-        <option value="2000">2000 × 2000  High resolution</option>
+        <option value="1080">1080 Ãƒâ€” 1080  Social</option>
+        <option value="1600">1600 Ãƒâ€” 1600  Product</option>
+        <option value="2000">2000 Ãƒâ€” 2000  High resolution</option>
       </select>
       <div class="range-group">
         <label class="field-label">Download format</label>
@@ -462,7 +462,7 @@ footer span{color:var(--green)}
 </section>
 
 <footer>
-  Made for creators and online sellers · <span>AI HUB</span>
+  Made for creators and online sellers Ã‚Â· <span>AI HUB</span>
 </footer>
 
 <script type="module">
@@ -546,11 +546,11 @@ function selectImage(file){
     $("fileInfo").style.display = "block";
     $("fileInfo").innerHTML =
       "<strong>Image ready</strong><br>"+file.name+"<br>"+
-      img.naturalWidth+" × "+img.naturalHeight+" px · "+
+      img.naturalWidth+" Ãƒâ€” "+img.naturalHeight+" px Ã‚Â· "+
       (file.size/1024/1024).toFixed(2)+" MB";
     $("emptyState").style.display = "none";
     canvas.style.display = "block";
-    $("canvasInfo").textContent = img.naturalWidth+" × "+img.naturalHeight+" px";
+    $("canvasInfo").textContent = img.naturalWidth+" Ãƒâ€” "+img.naturalHeight+" px";
     setStatus("Image loaded. Click Remove Background with AI.");
     updateButtons();
     render();
@@ -730,7 +730,7 @@ function render(){
   ctx.drawImage(source,x,y,dw,dh);
   ctx.restore();
 
-  $("canvasInfo").textContent=w+" × "+h+" px";
+  $("canvasInfo").textContent=w+" Ãƒâ€” "+h+" px";
 }
 
 ["brightness","contrast","saturation","shadow"].forEach(id=>{
