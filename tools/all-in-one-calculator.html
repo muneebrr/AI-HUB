@@ -1,0 +1,1472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free All-in-One Calculator Online | AI HUB</title>
+    <meta name="description" content="Use six free online calculators in one place: scientific, percentage, salary, age, profit and discount calculators. Fast, easy and private.">
+    <meta name="keywords" content="free online calculator, all in one calculator, scientific calculator, percentage calculator, salary calculator, age calculator, profit calculator, discount calculator">
+    <meta name="author" content="AI HUB">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://muneebrr.github.io/AI-HUB/tools/all-in-one-calculator.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free All-in-One Calculator Online | AI HUB">
+    <meta property="og:description" content="Six useful online calculators in one free, easy-to-use tool.">
+    <meta property="og:url" content="https://muneebrr.github.io/AI-HUB/tools/all-in-one-calculator.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #08111f;
+            --panel: #101c2d;
+            --panel2: #142237;
+            --border: #26364c;
+            --text: #edf4ff;
+            --muted: #91a2b9;
+            --green: #20d69a;
+            --green-dark: #0eaa78;
+            --danger: #fb7185;
+            --radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: "DM Sans", sans-serif;
+            line-height: 1.6;
+        }
+
+        button, input, select {
+            font: inherit;
+        }
+
+        button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1120px, calc(100% - 36px));
+            margin: auto;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(8, 17, 31, .94);
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(14px);
+        }
+
+        .nav-inner {
+            min-height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font: 700 23px "Space Grotesk", sans-serif;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--green);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: var(--green);
+        }
+
+        .nav-home {
+            color: var(--green) !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            color: var(--text);
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 7px 12px;
+            cursor: pointer;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 0 36px;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            padding: 6px 13px;
+            border: 1px solid rgba(32,214,154,.3);
+            border-radius: 30px;
+            color: var(--green);
+            background: rgba(32,214,154,.07);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .7px;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3 {
+            font-family: "Space Grotesk", sans-serif;
+            line-height: 1.2;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            letter-spacing: -1.8px;
+            margin: 17px 0 14px;
+        }
+
+        .hero h1 span {
+            color: var(--green);
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .calculator-section {
+            padding: 20px 0 65px;
+        }
+
+        .calculator-layout {
+            display: grid;
+            grid-template-columns: 245px 1fr;
+            gap: 22px;
+            align-items: start;
+        }
+
+        .tabs, .calculator-panel, .info-card {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+        }
+
+        .tabs {
+            padding: 12px;
+            display: grid;
+            gap: 7px;
+            position: sticky;
+            top: 88px;
+        }
+
+        .tab-btn {
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--muted);
+            padding: 12px;
+            text-align: left;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: .2s;
+        }
+
+        .tab-btn:hover {
+            background: var(--panel2);
+            color: var(--text);
+        }
+
+        .tab-btn.active {
+            background: rgba(32,214,154,.1);
+            border-color: rgba(32,214,154,.25);
+            color: var(--green);
+        }
+
+        .tab-btn span {
+            display: inline-block;
+            width: 27px;
+            font-size: 17px;
+        }
+
+        .calculator-panel {
+            padding: 28px;
+            min-height: 470px;
+        }
+
+        .calc-content {
+            display: none;
+        }
+
+        .calc-content.active {
+            display: block;
+        }
+
+        .calc-heading {
+            margin-bottom: 24px;
+        }
+
+        .calc-heading h2 {
+            font-size: 25px;
+            margin-bottom: 7px;
+        }
+
+        .calc-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .field-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 17px;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            min-width: 0;
+        }
+
+        .field.full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            color: #c8d5e6;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        input, select {
+            width: 100%;
+            min-width: 0;
+            background: #0a1525;
+            color: var(--text);
+            border: 1px solid var(--border);
+            outline: none;
+            padding: 12px 13px;
+            border-radius: 9px;
+            transition: .2s;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--green);
+            box-shadow: 0 0 0 3px rgba(32,214,154,.09);
+        }
+
+        input::placeholder {
+            color: #63748a;
+        }
+
+        .primary-btn, .secondary-btn {
+            border: 0;
+            border-radius: 9px;
+            padding: 12px 19px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .primary-btn {
+            background: var(--green);
+            color: #062218;
+        }
+
+        .primary-btn:hover {
+            background: #43e7b0;
+            transform: translateY(-1px);
+        }
+
+        .secondary-btn {
+            background: var(--panel2);
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .secondary-btn:hover {
+            border-color: var(--green);
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 21px;
+        }
+
+        .result {
+            display: none;
+            margin-top: 23px;
+            padding: 19px;
+            border-radius: 12px;
+            background: rgba(32,214,154,.07);
+            border: 1px solid rgba(32,214,154,.25);
+        }
+
+        .result.show {
+            display: block;
+        }
+
+        .result-label {
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .7px;
+        }
+
+        .result-value {
+            color: var(--green);
+            font: 700 clamp(22px, 4vw, 30px) "Space Grotesk", sans-serif;
+            overflow-wrap: anywhere;
+            margin: 5px 0;
+        }
+
+        .result-detail {
+            color: #c0cddd;
+            font-size: 13px;
+            white-space: pre-line;
+        }
+
+        .result-copy {
+            margin-top: 12px;
+            padding: 7px 12px;
+            font-size: 12px;
+        }
+
+        .scientific-display {
+            margin-bottom: 15px;
+        }
+
+        .scientific-display input {
+            text-align: right;
+            font: 600 25px "Space Grotesk", sans-serif;
+            padding: 18px;
+        }
+
+        .scientific-result {
+            color: var(--green);
+            text-align: right;
+            min-height: 32px;
+            font: 600 19px "Space Grotesk", sans-serif;
+            padding: 7px 4px;
+            overflow-wrap: anywhere;
+        }
+
+        .keypad {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 9px;
+        }
+
+        .key {
+            min-height: 49px;
+            background: var(--panel2);
+            border: 1px solid var(--border);
+            color: var(--text);
+            border-radius: 9px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .key:hover {
+            border-color: var(--green);
+            color: var(--green);
+        }
+
+        .key.operator {
+            color: var(--green);
+        }
+
+        .key.equal {
+            background: var(--green);
+            color: #062218;
+            border-color: var(--green);
+        }
+
+        .key.danger {
+            color: var(--danger);
+        }
+
+        .helper {
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        .info-section {
+            padding: 0 0 65px;
+        }
+
+        .info-heading {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .info-heading h2 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .info-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .info-card {
+            padding: 21px;
+        }
+
+        .info-card h3 {
+            font-size: 16px;
+            margin-bottom: 9px;
+        }
+
+        .info-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .faq-section {
+            padding: 0 0 65px;
+        }
+
+        .faq-section h2 {
+            text-align: center;
+            margin-bottom: 23px;
+            font-size: 28px;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: auto;
+            display: grid;
+            gap: 10px;
+        }
+
+        details {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 11px;
+            padding: 16px 19px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        details p {
+            color: var(--muted);
+            font-size: 13px;
+            padding-top: 11px;
+        }
+
+        .footer {
+            border-top: 1px solid var(--border);
+            padding: 23px 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .footer p, .footer-links {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a:hover {
+            color: var(--green);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 22px;
+            left: 50%;
+            transform: translate(-50%, 15px);
+            background: var(--green);
+            color: #062218;
+            padding: 10px 18px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            opacity: 0;
+            pointer-events: none;
+            transition: .2s;
+            z-index: 50;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+        }
+
+        @media(max-width: 760px) {
+            .calculator-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .tabs {
+                position: static;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+
+            .tab-btn {
+                text-align: center;
+                padding: 10px 5px;
+                font-size: 12px;
+            }
+
+            .tab-btn span {
+                display: block;
+                width: auto;
+                font-size: 18px;
+            }
+
+            .calculator-panel {
+                padding: 21px;
+            }
+
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                padding: 18px;
+                background: var(--panel);
+                border-bottom: 1px solid var(--border);
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 17px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .container {
+                width: min(100% - 24px, 1120px);
+            }
+
+            .hero {
+                padding: 45px 0 28px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .field-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .field.full {
+                grid-column: auto;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .calculator-panel {
+                padding: 16px;
+            }
+
+            .keypad {
+                gap: 6px;
+            }
+
+            .key {
+                min-height: 45px;
+                font-size: 13px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "AI HUB All-in-One Calculator",
+        "url": "https://muneebrr.github.io/AI-HUB/tools/all-in-one-calculator.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "description": "A free online tool with scientific, percentage, salary, age, profit and discount calculators."
+    }
+    </script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="../index.html" class="logo">AI <span>HUB</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="../index.html">Home</a>
+            <a href="#calculator">Calculator</a>
+            <a href="#features">Features</a>
+            <a href="#faq">FAQs</a>
+            <a href="../index.html" class="nav-home">← Back to Home</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <span class="eyebrow">Free Online Utility</span>
+            <h1>All-in-One <span>Calculator</span></h1>
+            <p>Six useful calculators in one place. Calculate percentages, salary, age, profit, discounts and scientific expressions quickly and easily.</p>
+        </div>
+    </section>
+
+    <section class="calculator-section" id="calculator">
+        <div class="container calculator-layout">
+
+            <aside class="tabs" aria-label="Calculator types">
+                <button class="tab-btn active" data-tab="scientific"><span>∑</span> Scientific</button>
+                <button class="tab-btn" data-tab="percentage"><span>%</span> Percentage</button>
+                <button class="tab-btn" data-tab="salary"><span>₹</span> Salary</button>
+                <button class="tab-btn" data-tab="age"><span>🎂</span> Age</button>
+                <button class="tab-btn" data-tab="profit"><span>↗</span> Profit / Loss</button>
+                <button class="tab-btn" data-tab="discount"><span>％</span> Discount</button>
+            </aside>
+
+            <div class="calculator-panel">
+
+                <!-- SCIENTIFIC CALCULATOR -->
+                <section class="calc-content active" id="scientific">
+                    <div class="calc-heading">
+                        <h2>Scientific Calculator</h2>
+                        <p>Perform basic and advanced mathematical calculations.</p>
+                    </div>
+
+                    <div class="scientific-display">
+                        <input id="sciInput" type="text" placeholder="Enter expression" autocomplete="off" aria-label="Scientific expression">
+                        <div class="scientific-result" id="sciResult" aria-live="polite"></div>
+                    </div>
+
+                    <div class="keypad">
+                        <button class="key danger" data-key="clear">AC</button>
+                        <button class="key" data-key="back">⌫</button>
+                        <button class="key operator" data-value="(">(</button>
+                        <button class="key operator" data-value=")">)</button>
+                        <button class="key operator" data-value="/">÷</button>
+
+                        <button class="key" data-value="sin(">sin</button>
+                        <button class="key" data-value="cos(">cos</button>
+                        <button class="key" data-value="tan(">tan</button>
+                        <button class="key" data-value="sqrt(">√</button>
+                        <button class="key operator" data-value="*">×</button>
+
+                        <button class="key" data-value="log(">log</button>
+                        <button class="key" data-value="ln(">ln</button>
+                        <button class="key" data-value="π">π</button>
+                        <button class="key" data-value="^">xʸ</button>
+                        <button class="key operator" data-value="-">−</button>
+
+                        <button class="key" data-value="7">7</button>
+                        <button class="key" data-value="8">8</button>
+                        <button class="key" data-value="9">9</button>
+                        <button class="key" data-value="!">!</button>
+                        <button class="key operator" data-value="+">+</button>
+
+                        <button class="key" data-value="4">4</button>
+                        <button class="key" data-value="5">5</button>
+                        <button class="key" data-value="6">6</button>
+                        <button class="key" data-value=".">.</button>
+                        <button class="key" data-value="e">e</button>
+
+                        <button class="key" data-value="1">1</button>
+                        <button class="key" data-value="2">2</button>
+                        <button class="key" data-value="3">3</button>
+                        <button class="key" data-value="0">0</button>
+                        <button class="key equal" data-key="equal">=</button>
+                    </div>
+                    <p class="helper">Trigonometric functions use degrees. Use parentheses for function inputs, e.g. sin(30).</p>
+                </section>
+
+                <!-- PERCENTAGE CALCULATOR -->
+                <section class="calc-content" id="percentage">
+                    <div class="calc-heading">
+                        <h2>Percentage Calculator</h2>
+                        <p>Calculate percentages, increases, decreases and differences.</p>
+                    </div>
+
+                    <div class="field-grid">
+                        <div class="field full">
+                            <label for="percentMode">Calculation type</label>
+                            <select id="percentMode">
+                                <option value="of">What is X% of Y?</option>
+                                <option value="is">X is what percentage of Y?</option>
+                                <option value="increase">Increase a number by X%</option>
+                                <option value="decrease">Decrease a number by X%</option>
+                                <option value="difference">Percentage difference between two numbers</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="percentA" id="percentLabelA">Percentage (%)</label>
+                            <input type="number" id="percentA" placeholder="e.g. 20">
+                        </div>
+                        <div class="field">
+                            <label for="percentB" id="percentLabelB">Number</label>
+                            <input type="number" id="percentB" placeholder="e.g. 500">
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-btn" id="percentCalculate">Calculate</button>
+                        <button class="secondary-btn" data-clear="percentage">Clear</button>
+                    </div>
+                    <div class="result" id="percentResult" aria-live="polite"></div>
+                </section>
+
+                <!-- SALARY CALCULATOR -->
+                <section class="calc-content" id="salary">
+                    <div class="calc-heading">
+                        <h2>Salary Calculator</h2>
+                        <p>Convert pay periods and calculate take-home salary after your own deductions.</p>
+                    </div>
+
+                    <div class="field-grid">
+                        <div class="field">
+                            <label for="salaryAmount">Salary amount</label>
+                            <input type="number" id="salaryAmount" min="0" placeholder="e.g. 5000">
+                        </div>
+                        <div class="field">
+                            <label for="salaryPeriod">Salary period</label>
+                            <select id="salaryPeriod">
+                                <option value="monthly">Monthly</option>
+                                <option value="yearly">Yearly</option>
+                                <option value="hourly">Hourly</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="salaryHours">Hours per week (hourly pay)</label>
+                            <input type="number" id="salaryHours" min="0" value="40">
+                        </div>
+                        <div class="field">
+                            <label for="salaryWeeks">Working weeks per year</label>
+                            <input type="number" id="salaryWeeks" min="0" value="52">
+                        </div>
+                        <div class="field full">
+                            <label for="salaryDeductions">Total deductions per month</label>
+                            <input type="number" id="salaryDeductions" min="0" value="0" placeholder="Enter your own deductions">
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-btn" id="salaryCalculate">Calculate Salary</button>
+                        <button class="secondary-btn" data-clear="salary">Clear</button>
+                    </div>
+                    <div class="result" id="salaryResult" aria-live="polite"></div>
+                    <p class="helper">Enter deductions yourself. No country-specific tax rates or automatic tax assumptions are applied.</p>
+                </section>
+
+                <!-- AGE CALCULATOR -->
+                <section class="calc-content" id="age">
+                    <div class="calc-heading">
+                        <h2>Age Calculator</h2>
+                        <p>Find your exact age in years, months and days.</p>
+                    </div>
+
+                    <div class="field-grid">
+                        <div class="field full">
+                            <label for="birthDate">Date of birth</label>
+                            <input type="date" id="birthDate">
+                        </div>
+                        <div class="field full">
+                            <label for="ageAsOf">Calculate age as of</label>
+                            <input type="date" id="ageAsOf">
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-btn" id="ageCalculate">Calculate Age</button>
+                        <button class="secondary-btn" data-clear="age">Clear</button>
+                    </div>
+                    <div class="result" id="ageResult" aria-live="polite"></div>
+                </section>
+
+                <!-- PROFIT CALCULATOR -->
+                <section class="calc-content" id="profit">
+                    <div class="calc-heading">
+                        <h2>Profit &amp; Loss Calculator</h2>
+                        <p>Calculate profit, loss, profit margin and percentage.</p>
+                    </div>
+
+                    <div class="field-grid">
+                        <div class="field">
+                            <label for="costPrice">Cost price</label>
+                            <input type="number" id="costPrice" min="0" placeholder="e.g. 100">
+                        </div>
+                        <div class="field">
+                            <label for="sellingPrice">Selling price</label>
+                            <input type="number" id="sellingPrice" min="0" placeholder="e.g. 150">
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-btn" id="profitCalculate">Calculate Profit / Loss</button>
+                        <button class="secondary-btn" data-clear="profit">Clear</button>
+                    </div>
+                    <div class="result" id="profitResult" aria-live="polite"></div>
+                </section>
+
+                <!-- DISCOUNT CALCULATOR -->
+                <section class="calc-content" id="discount">
+                    <div class="calc-heading">
+                        <h2>Discount Calculator</h2>
+                        <p>Find the discount amount, savings and final price.</p>
+                    </div>
+
+                    <div class="field-grid">
+                        <div class="field">
+                            <label for="originalPrice">Original price</label>
+                            <input type="number" id="originalPrice" min="0" placeholder="e.g. 200">
+                        </div>
+                        <div class="field">
+                            <label for="discountPercent">Discount (%)</label>
+                            <input type="number" id="discountPercent" min="0" max="100" placeholder="e.g. 25">
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary-btn" id="discountCalculate">Calculate Discount</button>
+                        <button class="secondary-btn" data-clear="discount">Clear</button>
+                    </div>
+                    <div class="result" id="discountResult" aria-live="polite"></div>
+                </section>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section" id="features">
+        <div class="container">
+            <div class="info-heading">
+                <h2>Six Calculators, One Simple Tool</h2>
+                <p>Useful calculations for everyday life, study, work and business.</p>
+            </div>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>Scientific Calculator</h3>
+                    <p>Calculate trigonometric functions, logarithms, roots, powers and mathematical expressions.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Percentage Calculator</h3>
+                    <p>Work out percentages, percentage increases, decreases and differences.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Salary Calculator</h3>
+                    <p>Convert hourly, monthly and yearly pay and estimate take-home pay after entered deductions.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Age Calculator</h3>
+                    <p>Calculate age in years, months and days between two dates.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Profit &amp; Loss Calculator</h3>
+                    <p>Find profit, loss, profit percentage and profit margin using cost and selling prices.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Discount Calculator</h3>
+                    <p>Calculate how much you save and the final price after a percentage discount.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>Is this all-in-one calculator free?</summary>
+                    <p>Yes. All six calculators are free to use without registration or subscription.</p>
+                </details>
+                <details>
+                    <summary>Can I use this calculator on my mobile?</summary>
+                    <p>Yes. The calculator is designed to work on mobile phones, tablets and desktop computers.</p>
+                </details>
+                <details>
+                    <summary>How does the salary calculator work?</summary>
+                    <p>Enter your pay amount and pay period. The calculator converts it to yearly, monthly and hourly estimates using your working hours and weeks. You can also enter your own monthly deductions.</p>
+                </details>
+                <details>
+                    <summary>Does the salary calculator automatically calculate taxes?</summary>
+                    <p>No. Tax rules differ by country and personal circumstances. Enter your own deductions to estimate take-home pay.</p>
+                </details>
+                <details>
+                    <summary>Are my calculations uploaded or stored?</summary>
+                    <p>No. Calculations run directly in your browser. This page does not send your calculator inputs to a server.</p>
+                </details>
+                <details>
+                    <summary>Which scientific calculator functions are supported?</summary>
+                    <p>The scientific calculator supports addition, subtraction, multiplication, division, brackets, powers, factorials, square roots, sine, cosine, tangent, logarithms, pi and e.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>© <span id="year"></span> AI HUB. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../privacy-policy.html">Privacy Policy</a>
+            <a href="../contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* =========================
+   COMMON HELPERS
+========================= */
+
+const $ = id => document.getElementById(id);
+
+const numberValue = id => {
+    const value = $(id).value.trim();
+    return value === "" ? NaN : Number(value);
+};
+
+const formatNumber = value => {
+    if (!Number.isFinite(value)) return "Invalid result";
+    return new Intl.NumberFormat(undefined, {
+        maximumFractionDigits: 6
+    }).format(value);
+};
+
+let lastCopiedText = "";
+
+function showResult(id, heading, value, detail = "") {
+    const box = $(id);
+    lastCopiedText = [heading, value, detail].filter(Boolean).join("\n");
+
+    box.innerHTML = `
+        <div class="result-label">${heading}</div>
+        <div class="result-value">${value}</div>
+        <div class="result-detail">${detail}</div>
+        <button class="secondary-btn result-copy" type="button">Copy Result</button>
+    `;
+
+    box.classList.add("show");
+
+    box.querySelector(".result-copy").addEventListener("click", copyResult);
+}
+
+function showError(id, message) {
+    const box = $(id);
+    box.innerHTML = `
+        <div class="result-label">Please check your input</div>
+        <div class="result-detail">${message}</div>
+    `;
+    box.classList.add("show");
+    lastCopiedText = message;
+}
+
+function hideResult(id) {
+    $(id).classList.remove("show");
+    $(id).innerHTML = "";
+}
+
+async function copyResult() {
+    try {
+        await navigator.clipboard.writeText(lastCopiedText);
+        showToast("Result copied!");
+    } catch {
+        const textArea = document.createElement("textarea");
+        textArea.value = lastCopiedText;
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand("copy");
+        textArea.remove();
+        showToast("Result copied!");
+    }
+}
+
+let toastTimer;
+
+function showToast(message) {
+    const toast = $("toast");
+    toast.textContent = message;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+}
+
+function validNonNegative(...values) {
+    return values.every(value => Number.isFinite(value) && value >= 0);
+}
+
+/* =========================
+   NAVIGATION AND TABS
+========================= */
+
+$("menuToggle").addEventListener("click", () => {
+    $("navLinks").classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => $("navLinks").classList.remove("open"));
+});
+
+document.querySelectorAll(".tab-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(item => item.classList.remove("active"));
+        document.querySelectorAll(".calc-content").forEach(item => item.classList.remove("active"));
+
+        button.classList.add("active");
+        $(button.dataset.tab).classList.add("active");
+    });
+});
+
+/* =========================
+   SCIENTIFIC CALCULATOR
+========================= */
+
+const sciInput = $("sciInput");
+
+document.querySelectorAll("[data-value]").forEach(button => {
+    button.addEventListener("click", () => {
+        sciInput.value += button.dataset.value;
+        sciInput.focus();
+    });
+});
+
+document.querySelector('[data-key="clear"]').addEventListener("click", () => {
+    sciInput.value = "";
+    $("sciResult").textContent = "";
+});
+
+document.querySelector('[data-key="back"]').addEventListener("click", () => {
+    sciInput.value = sciInput.value.slice(0, -1);
+    sciInput.focus();
+});
+
+function factorial(n) {
+    if (!Number.isInteger(n) || n < 0 || n > 170) {
+        throw new Error("Factorial requires a whole number from 0 to 170.");
+    }
+
+    let result = 1;
+    for (let i = 2; i <= n; i++) result *= i;
+    return result;
+}
+
+function evaluateScientific(expression) {
+    if (!expression || !/^[0-9+\-*/().,!^πa-zA-Z\s]+$/.test(expression)) {
+        throw new Error("Enter a valid mathematical expression.");
+    }
+
+    let exp = expression.replace(/\s/g, "");
+    const names = exp.match(/[A-Za-z]+/g) || [];
+    if (names.some(name => !["sin", "cos", "tan", "sqrt", "log", "ln", "PI", "e"].includes(name))) {
+        throw new Error("Unsupported mathematical function.");
+    }
+    exp = exp.replace(/π/g, "PI");
+    exp = exp.replace(/\^/g, "**");
+
+    exp = exp.replace(/(\d+(?:\.\d+)?|\))!/g, "factorial($1)");
+
+    exp = exp.replace(/\b(sin|cos|tan|sqrt|log|ln)\(/g, (match, fn) => fn + "(");
+    exp = exp.replace(/\bPI\b/g, "Math.PI");
+    exp = exp.replace(/\be\b/g, "Math.E");
+
+    exp = exp.replace(/\bsin\(/g, "sin(")
+        .replace(/\bcos\(/g, "cos(")
+        .replace(/\btan\(/g, "tan(")
+        .replace(/\bsqrt\(/g, "sqrt(")
+        .replace(/\blog\(/g, "log(")
+        .replace(/\bln\(/g, "ln(");
+
+    if (/[^0-9+\-*/().,!A-Za-z\s]/.test(exp)) {
+        throw new Error("Unsupported character.");
+    }
+
+    const sin = x => Math.sin(x * Math.PI / 180);
+    const cos = x => Math.cos(x * Math.PI / 180);
+    const tan = x => Math.tan(x * Math.PI / 180);
+    const sqrt = Math.sqrt;
+    const log = Math.log10;
+    const ln = Math.log;
+
+    const result = Function(
+        "sin", "cos", "tan", "sqrt", "log", "ln", "factorial",
+        `"use strict"; return (${exp});`
+    )(sin, cos, tan, sqrt, log, ln, factorial);
+
+    if (typeof result !== "number" || !Number.isFinite(result)) {
+        throw new Error("This expression does not have a valid real result.");
+    }
+
+    return result;
+}
+
+function calculateScientific() {
+    try {
+        const result = evaluateScientific(sciInput.value);
+        $("sciResult").textContent = "= " + formatNumber(result);
+        lastCopiedText = sciInput.value + " = " + result;
+    } catch (error) {
+        $("sciResult").textContent = error.message;
+    }
+}
+
+document.querySelector('[data-key="equal"]').addEventListener("click", calculateScientific);
+
+sciInput.addEventListener("keydown", event => {
+    if (event.key === "Enter") calculateScientific();
+});
+
+/* =========================
+   PERCENTAGE CALCULATOR
+========================= */
+
+const percentMode = $("percentMode");
+
+function updatePercentageLabels() {
+    const mode = percentMode.value;
+    const labelA = $("percentLabelA");
+    const labelB = $("percentLabelB");
+
+    if (mode === "is") {
+        labelA.textContent = "First number (X)";
+        labelB.textContent = "Second number (Y)";
+    } else if (mode === "difference") {
+        labelA.textContent = "First number";
+        labelB.textContent = "Second number";
+    } else if (mode === "increase" || mode === "decrease") {
+        labelA.textContent = "Percentage (%)";
+        labelB.textContent = "Original number";
+    } else {
+        labelA.textContent = "Percentage (%)";
+        labelB.textContent = "Number";
+    }
+}
+
+percentMode.addEventListener("change", updatePercentageLabels);
+
+$("percentCalculate").addEventListener("click", () => {
+    const a = numberValue("percentA");
+    const b = numberValue("percentB");
+    const mode = percentMode.value;
+
+    if (!Number.isFinite(a) || !Number.isFinite(b)) {
+        return showError("percentResult", "Please enter both numbers.");
+    }
+
+    let result;
+    let detail;
+
+    if (mode === "of") {
+        result = (a / 100) * b;
+        detail = `${a}% of ${formatNumber(b)} = ${formatNumber(result)}`;
+    } else if (mode === "is") {
+        if (b === 0) return showError("percentResult", "The second number cannot be zero.");
+        result = (a / b) * 100;
+        detail = `${formatNumber(a)} is ${formatNumber(result)}% of ${formatNumber(b)}.`;
+    } else if (mode === "increase") {
+        result = b * (1 + a / 100);
+        detail = `Increase: ${formatNumber(result - b)} | Original: ${formatNumber(b)}`;
+    } else if (mode === "decrease") {
+        result = b * (1 - a / 100);
+        detail = `Decrease: ${formatNumber(b - result)} | Original: ${formatNumber(b)}`;
+    } else {
+        const average = (Math.abs(a) + Math.abs(b)) / 2;
+        if (average === 0) return showError("percentResult", "Both numbers cannot be zero.");
+        result = (Math.abs(a - b) / average) * 100;
+        detail = `Absolute difference: ${formatNumber(Math.abs(a - b))}`;
+    }
+
+    showResult("percentResult", "Calculated Result", formatNumber(result) + (mode === "is" || mode === "difference" ? "%" : ""), detail);
+});
+
+/* =========================
+   SALARY CALCULATOR
+========================= */
+
+$("salaryCalculate").addEventListener("click", () => {
+    const amount = numberValue("salaryAmount");
+    const hours = numberValue("salaryHours");
+    const weeks = numberValue("salaryWeeks");
+    const deductions = numberValue("salaryDeductions");
+    const period = $("salaryPeriod").value;
+
+    if (!Number.isFinite(amount) || amount < 0) {
+        return showError("salaryResult", "Enter a valid salary amount.");
+    }
+
+    if (!validNonNegative(hours, weeks, deductions) || hours === 0 || weeks === 0) {
+        return showError("salaryResult", "Enter valid working hours, weeks and deductions. Hours and weeks must be greater than zero.");
+    }
+
+    let monthlyGross;
+    let yearlyGross;
+
+    if (period === "monthly") {
+        monthlyGross = amount;
+        yearlyGross = amount * 12;
+    } else if (period === "yearly") {
+        yearlyGross = amount;
+        monthlyGross = amount / 12;
+    } else {
+        yearlyGross = amount * hours * weeks;
+        monthlyGross = yearlyGross / 12;
+    }
+
+    const hourlyGross = yearlyGross / (hours * weeks);
+    const monthlyNet = monthlyGross - deductions;
+    const yearlyNet = monthlyNet * 12;
+
+    const detail =
+        `Gross yearly: ${formatNumber(yearlyGross)}\n` +
+        `Gross monthly: ${formatNumber(monthlyGross)}\n` +
+        `Gross hourly: ${formatNumber(hourlyGross)}\n` +
+        `Monthly deductions: ${formatNumber(deductions)}\n` +
+        `Estimated yearly take-home: ${formatNumber(yearlyNet)}`;
+
+    showResult("salaryResult", "Estimated Monthly Take-Home", formatNumber(monthlyNet), detail);
+});
+
+/* =========================
+   AGE CALCULATOR
+========================= */
+
+function parseDateInput(value) {
+    if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
+    const [year, month, day] = value.split("-").map(Number);
+    const date = new Date(year, month - 1, day);
+
+    if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) {
+        return null;
+    }
+
+    return date;
+}
+
+function daysInMonth(year, month) {
+    return new Date(year, month + 1, 0).getDate();
+}
+
+$("ageCalculate").addEventListener("click", () => {
+    const birth = parseDateInput($("birthDate").value);
+    const asOf = parseDateInput($("ageAsOf").value);
+
+    if (!birth || !asOf) {
+        return showError("ageResult", "Please select valid dates.");
+    }
+
+    if (birth > asOf) {
+        return showError("ageResult", "Date of birth cannot be after the calculation date.");
+    }
+
+    let years = asOf.getFullYear() - birth.getFullYear();
+    let months = asOf.getMonth() - birth.getMonth();
+    let days = asOf.getDate() - birth.getDate();
+
+    if (days < 0) {
+        months--;
+        const previousMonth = (asOf.getMonth() + 11) % 12;
+        const previousYear = asOf.getMonth() === 0 ? asOf.getFullYear() - 1 : asOf.getFullYear();
+        days += daysInMonth(previousYear, previousMonth);
+    }
+
+    if (months < 0) {
+        years--;
+        months += 12;
+    }
+
+    const totalDays = Math.floor((asOf - birth) / 86400000);
+
+    showResult(
+        "ageResult",
+        "Your Exact Age",
+        `${years} years, ${months} months, ${days} days`,
+        `Total days lived: ${formatNumber(totalDays)}`
+    );
+});
+
+/* =========================
+   PROFIT AND LOSS
+========================= */
+
+$("profitCalculate").addEventListener("click", () => {
+    const cost = numberValue("costPrice");
+    const selling = numberValue("sellingPrice");
+
+    if (!validNonNegative(cost, selling) || cost === 0) {
+        return showError("profitResult", "Enter valid prices. Cost price must be greater than zero.");
+    }
+
+    const difference = selling - cost;
+    const percentage = (difference / cost) * 100;
+    const margin = selling === 0 ? 0 : (difference / selling) * 100;
+
+    const isProfit = difference >= 0;
+    const label = isProfit ? "Profit" : "Loss";
+
+    const detail =
+        `${label} percentage: ${formatNumber(Math.abs(percentage))}%\n` +
+        `Profit margin: ${formatNumber(margin)}%\n` +
+        `Cost price: ${formatNumber(cost)}\n` +
+        `Selling price: ${formatNumber(selling)}`;
+
+    showResult("profitResult", label, formatNumber(Math.abs(difference)), detail);
+});
+
+/* =========================
+   DISCOUNT CALCULATOR
+========================= */
+
+$("discountCalculate").addEventListener("click", () => {
+    const price = numberValue("originalPrice");
+    const percent = numberValue("discountPercent");
+
+    if (!validNonNegative(price, percent) || percent > 100) {
+        return showError("discountResult", "Enter a valid price and a discount between 0 and 100%.");
+    }
+
+    const savings = price * percent / 100;
+    const finalPrice = price - savings;
+
+    const detail =
+        `Original price: ${formatNumber(price)}\n` +
+        `Discount: ${formatNumber(percent)}%\n` +
+        `You save: ${formatNumber(savings)}`;
+
+    showResult("discountResult", "Final Price", formatNumber(finalPrice), detail);
+});
+
+/* =========================
+   CLEAR BUTTONS
+========================= */
+
+const clearFields = {
+    percentage: ["percentA", "percentB"],
+    salary: ["salaryAmount", "salaryDeductions"],
+    age: ["birthDate", "ageAsOf"],
+    profit: ["costPrice", "sellingPrice"],
+    discount: ["originalPrice", "discountPercent"]
+};
+
+document.querySelectorAll("[data-clear]").forEach(button => {
+    button.addEventListener("click", () => {
+        const type = button.dataset.clear;
+
+        (clearFields[type] || []).forEach(id => $(id).value = "");
+
+        if (type === "salary") {
+            $("salaryHours").value = "40";
+            $("salaryWeeks").value = "52";
+            $("salaryPeriod").value = "monthly";
+        }
+
+        hideResult({
+            percentage: "percentResult",
+            salary: "salaryResult",
+            age: "ageResult",
+            profit: "profitResult",
+            discount: "discountResult"
+        }[type]);
+    });
+});
+
+/* =========================
+   INITIALIZE
+========================= */
+
+$("year").textContent = new Date().getFullYear();
+
+const today = new Date();
+const localToday = [
+    today.getFullYear(),
+    String(today.getMonth() + 1).padStart(2, "0"),
+    String(today.getDate()).padStart(2, "0")
+].join("-");
+
+$("ageAsOf").value = localToday;
+$("birthDate").max = localToday;
+$("ageAsOf").min = $("birthDate").min || "1900-01-01";
+
+updatePercentageLabels();
+</script>
+
+</body>
+</html>

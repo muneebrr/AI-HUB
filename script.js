@@ -536,6 +536,16 @@ const tools = [
         color: "#0891b2",
         description: "Find evidence-based answers from research.",
         link: "https://consensus.app"
+    },
+
+    {
+        name: "All-in-One Calculator",
+        category: "Productivity",
+        price: "Free",
+        icon: "∑",
+        color: "#20d69a",
+        description: "Free online scientific, percentage, salary, age, profit and discount calculators.",
+        link: "tools/all-in-one-calculator.html"
     }
 
 ];
